@@ -1,90 +1,84 @@
 # BTD Newsletter Studio
 
 A newsletter-writing studio for **Matthew Brown** (BeingThinkingDoing).
-Local demo build — no API key required.
 
-## What this is
+Pick a topic, a format, one or two podcast guests, a working concept — click **Generate draft** and get a newsletter in Matthew's voice, streamed into a live preview.
 
-A web app that takes a topic, a format, one or two podcast guests, and a working concept — and assembles a tailored prompt that produces a newsletter draft **indistinguishable from Matthew's own writing**.
+## What's under the hood
 
-The app doesn't call an LLM itself (yet). It builds the perfect prompt, you paste it into Claude / Claude Code, paste the response back, and the app renders it as a finished newsletter.
+- **Voice corpus**: Matthew's bio + 6 past newsletters + 7 podcast transcripts, bundled at build time.
+- **Prompt assembly**: `web/prompt.js` stitches the brief, format rules, voice profile, and selected transcripts into a single prompt engineered for voice fidelity.
+- **Generation**: the server (`scripts/serve.mjs`) forwards the prompt to Claude (Sonnet 4.5 by default) and streams the response back via Server-Sent Events.
+- **Fallback**: if no `ANTHROPIC_API_KEY` is set, the Generate button hides itself and users can still copy the raw prompt to run it manually in any LLM.
 
 ## Running locally
 
-Requirements: Node 18+ (you have v22, you're fine).
+Requires Node 18+.
 
 ```bash
-npm run dev
+npm install              # installs @anthropic-ai/sdk (only dep)
+npm run build            # bundles corpus/ → web/data.js
+ANTHROPIC_API_KEY=sk-ant-... npm start
 ```
 
 Open <http://localhost:3000>.
 
-That's it. No install step — there are no dependencies.
+Without the key set, the app still works in copy-prompt mode — useful for inspecting the assembled prompt without burning credits.
 
-If you ever change something in `corpus/` (new transcript, new past newsletter), rebuild the bundled data:
+## Deploying to Render
 
-```bash
-npm run build
-```
+1. Push to GitHub (already done: `drgregs/matthews-newsletter-bot`).
+2. On Render, **New → Blueprint** → select this repo. Render reads `render.yaml` and provisions the Web Service.
+3. In **Environment**, set `ANTHROPIC_API_KEY` to your key from <https://console.anthropic.com>.
+4. First deploy takes ~90s. Subsequent pushes to `main` auto-deploy.
+
+Free tier sleeps after 15 min idle (≈15s cold start). Upgrade to Starter ($7/mo) for always-on.
 
 ## Demo flow (for Matthew)
 
-1. **Open** the app at <http://localhost:3000>.
-2. **Pick a topic** — or click the circular arrow for a suggestion.
-3. **Pick a format** — the monthly "Three Things" is the default and matches his existing voice.
-4. **Pick one or two guests** — their full podcast transcript will be bundled into the prompt.
-5. **Pick a working concept** (optional) — e.g. "Saying No", "Pre-mortems", etc.
-6. **Add a specific angle** (optional) — anything Matthew wants to lead with.
-7. Click **Assemble prompt**.
-8. Click **Copy prompt** → open Claude (claude.ai or Claude Code) → paste → hit enter.
-9. Copy Claude's response → paste into the **Preview draft** box in the app.
-10. The newsletter renders beautifully, ready to publish.
+1. Pick a **topic** — or click the arrow for a suggestion.
+2. Pick a **format** (monthly "Three Things" is default).
+3. Pick one or two **guests** — their transcripts feed the prompt.
+4. Pick a **working concept** + optional **angle**.
+5. Click **Generate draft** — the newsletter streams into the preview pane.
+6. Edit the markdown, hit **Copy markdown** or **Copy as HTML**, paste into his publishing tool.
 
-## Pre-made samples (to show Matthew *before* generating live)
+## Tuning the voice
 
-Two polished sample newsletters live in `samples/`:
+The system prompt lives in `web/prompt.js` — voice rules, quality bar, structural signatures, output format. Edit and redeploy.
 
-- `sample-01-neil-laughton-mission-clarity.md`
-- `sample-02-steve-chapman-evidence-vs-story.md`
+**Adding a new past newsletter:** drop the `.md` in `corpus/newsletters/`, add an entry to `NEWSLETTER_META` in `scripts/build-data.mjs`, run `npm run build`.
 
-These were written against the voice profile and real transcripts. Show these first — they demonstrate the bar the tool is aiming for.
+**Adding a new transcript:** drop the `.txt` in `corpus/transcripts/`, add a guest to `GUEST_META` in the same build script.
 
 ## Project structure
 
 ```
 Matthew's Newsletter App/
-├── corpus/                  # source content — edit these to change the voice corpus
+├── corpus/                  # source content — edit to change the voice corpus
 │   ├── bio/about-matthew.md
-│   ├── newsletters/         # past newsletters (.md) — voice examples
-│   └── transcripts/         # podcast transcripts (.txt) — source material
-├── samples/                 # pre-generated sample newsletters for demo
+│   ├── newsletters/         # past newsletters (.md)
+│   └── transcripts/         # podcast transcripts (.txt)
+├── samples/                 # pre-generated demo newsletters
 ├── scripts/
-│   ├── build-data.mjs       # bundles corpus/ into web/data.json
-│   └── serve.mjs            # tiny local HTTP server
+│   ├── build-data.mjs       # bundles corpus/ → web/data.js
+│   └── serve.mjs            # static + API server (POST /api/generate)
 ├── web/
 │   ├── index.html
 │   ├── styles.css
-│   ├── prompt.js            # prompt-assembly logic (edit to tune the voice)
-│   ├── app.js               # UI + markdown rendering
-│   └── data.json            # (generated) bundled corpus
-├── package.json
-└── README.md
+│   ├── prompt.js            # prompt assembly
+│   ├── app.js               # UI + streaming client
+│   └── data.js              # (generated, gitignored)
+├── render.yaml              # Render Blueprint
+└── package.json
 ```
 
-## Tuning the voice
+## Cost notes
 
-If a draft ever drifts from Matthew's tone, the system prompt lives in `web/prompt.js` in the `assemble()` function. Edit the voice rules, examples, or structural instructions there, rerun `npm run dev`, and try again.
+- Each newsletter generation: ~$0.10–0.30 (prompt is large due to transcripts).
+- Render free tier: free, but cold-starts after idle.
+- Optional hardening: add **prompt caching** on the system block to cut cost ~90% after the first call per cache window.
 
-If you add **new past newsletters** (Matthew will keep writing), drop them into `corpus/newsletters/` as `.md` files, add an entry to `NEWSLETTER_META` in `scripts/build-data.mjs`, and run `npm run build`.
+## Rate limiting
 
-If you add **new transcripts**, drop the `.txt` into `corpus/transcripts/` and add the guest to `GUEST_META` in the same build script.
-
-## Adding live API generation (later)
-
-When Matthew is ready, we can drop in the Anthropic API to skip the copy/paste step. It's a ~30-line change:
-
-1. Add `@anthropic-ai/sdk` as a dependency.
-2. Create `scripts/api.mjs` with a `/api/generate` endpoint that takes `{ system, user }` and returns the draft. Use **prompt caching** on the system block — the corpus is big and static, so caching cuts cost by ~90% after the first call.
-3. Replace the "Copy prompt" button with a "Generate" button in `app.js`.
-
-For now, the copy-paste flow is faster to demo and costs nothing.
+Default: 30 generations per hour per IP. Tune via `RATE_LIMIT_PER_HOUR` env var.

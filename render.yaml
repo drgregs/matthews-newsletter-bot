@@ -1,13 +1,23 @@
-# Render deployment config — see https://render.com/docs/blueprint-spec
-# Static site: Render runs `npm run build` on every push to main,
-# then serves the ./web directory.
+# Render deployment config — https://render.com/docs/blueprint-spec
+# Web service: Node runtime. Serves /web and exposes POST /api/generate
+# which streams a draft from the Anthropic API using ANTHROPIC_API_KEY.
 services:
   - type: web
     name: btd-newsletter-studio
-    runtime: static
-    buildCommand: npm run build
-    staticPublishPath: ./web
-    pullRequestPreviewsEnabled: false
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false  # Set manually in Render dashboard — never committed.
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-4-5
+      - key: RATE_LIMIT_PER_HOUR
+        value: "30"
+      - key: NODE_VERSION
+        value: "20"
     headers:
       - path: /*
         name: X-Content-Type-Options
@@ -15,6 +25,3 @@ services:
       - path: /*
         name: Referrer-Policy
         value: strict-origin-when-cross-origin
-      - path: /*
-        name: Permissions-Policy
-        value: camera=(), microphone=(), geolocation=()

@@ -1,15 +1,19 @@
 {
   "name": "btd-newsletter-studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Newsletter generator for Matthew Brown (BeingThinkingDoing)",
   "type": "module",
   "scripts": {
     "build": "node scripts/build-data.mjs",
     "serve": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
     "dev": "npm run build && npm run serve"
   },
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.91.0"
   }
 }

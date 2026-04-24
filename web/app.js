@@ -3,6 +3,8 @@
 const STATE = {
   data: null,
   lastPrompt: null,
+  apiConfigured: false,
+  generating: false,
 };
 
 const SUGGESTIONS = [
@@ -37,7 +39,7 @@ function toast(msg, variant) {
   clearTimeout(toast._timer);
   toast._timer = setTimeout(() => {
     t.hidden = true;
-  }, 2200);
+  }, 2800);
 }
 
 function loadData() {
@@ -96,26 +98,24 @@ function assemble() {
 
   const promptBox = $("#prompt-details");
   const output = $("#prompt-output");
-  const copyBtn = $("#copy-prompt");
   const meta = $("#prompt-meta");
 
   output.textContent = combined;
   promptBox.hidden = false;
-  promptBox.open = false;
-  copyBtn.disabled = false;
 
   const charCount = combined.length.toLocaleString();
   const tokenEst = Math.round(combined.length / 4).toLocaleString();
   meta.textContent = `~${tokenEst} tokens · ${charCount} chars · ${form.guests.length} guest${form.guests.length === 1 ? "" : "s"}`;
 
-  toast("Prompt assembled");
+  return STATE.lastPrompt;
 }
 
 async function copyPrompt() {
-  if (!STATE.lastPrompt) return;
+  if (STATE.generating) return;
+  const prompt = assemble();
   const btn = $("#copy-prompt");
   try {
-    await navigator.clipboard.writeText(STATE.lastPrompt.combined);
+    await navigator.clipboard.writeText(prompt.combined);
     toast("Copied to clipboard — paste into Claude");
     btn.classList.add("is-success");
     const label = btn.querySelector(".btn-text");
@@ -128,7 +128,122 @@ async function copyPrompt() {
       }, 1600);
     }
   } catch {
-    toast("Copy failed — select text from the viewer", "error");
+    toast("Copy failed — open 'View assembled prompt' and copy manually", "error");
+  }
+}
+
+// ---- Server-side generation (streaming SSE) ----
+
+async function generateDraft() {
+  if (STATE.generating) return;
+
+  const prompt = assemble();
+  if (!prompt) return;
+
+  const btn = $("#generate-draft");
+  const label = btn.querySelector(".btn-text");
+  const originalLabel = label?.textContent ?? "Generate draft";
+  const copyBtn = $("#copy-prompt");
+  const draftInput = $("#draft-input");
+
+  STATE.generating = true;
+  btn.disabled = true;
+  copyBtn.disabled = true;
+  btn.classList.add("is-loading");
+  if (label) label.textContent = "Generating…";
+
+  draftInput.value = "";
+  renderPreview();
+
+  // Drop the user into the preview section so they can watch it stream in.
+  document
+    .querySelector("section[data-step='5']")
+    ?.scrollIntoView({ behavior: "smooth", block: "start" });
+
+  let charCount = 0;
+  const t0 = performance.now();
+
+  try {
+    const res = await fetch("/api/generate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ system: prompt.system, user: prompt.user }),
+    });
+
+    if (!res.ok || !res.body) {
+      const errBody = await res.json().catch(() => ({ error: `HTTP ${res.status}` }));
+      throw new Error(errBody.error || `HTTP ${res.status}`);
+    }
+
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+
+    streamLoop: for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+
+      const events = buffer.split("\n\n");
+      buffer = events.pop() ?? "";
+
+      for (const raw of events) {
+        const trimmed = raw.trim();
+        if (!trimmed || trimmed.startsWith(":")) continue;
+
+        let eventType = "message";
+        let data = "";
+        for (const line of raw.split("\n")) {
+          if (line.startsWith("event: ")) eventType = line.slice(7).trim();
+          else if (line.startsWith("data: ")) data = line.slice(6);
+        }
+
+        if (eventType === "error") {
+          let msg = "Generation failed";
+          try { msg = JSON.parse(data).error ?? msg; } catch {}
+          throw new Error(msg);
+        }
+        if (eventType === "done") {
+          break streamLoop;
+        }
+        if (eventType === "delta" && data) {
+          try {
+            const { text } = JSON.parse(data);
+            if (text) {
+              draftInput.value += text;
+              charCount += text.length;
+              renderPreview();
+            }
+          } catch {
+            /* malformed chunk — ignore */
+          }
+        }
+      }
+    }
+
+    const seconds = Math.round((performance.now() - t0) / 1000);
+    toast(`Draft ready — ${charCount.toLocaleString()} chars in ${seconds}s`);
+  } catch (err) {
+    const msg = err?.message ?? "Generate failed";
+    toast(msg, "error");
+    console.error("[generate]", err);
+  } finally {
+    STATE.generating = false;
+    btn.disabled = false;
+    copyBtn.disabled = false;
+    btn.classList.remove("is-loading");
+    if (label) label.textContent = originalLabel;
+  }
+}
+
+async function detectApi() {
+  try {
+    const res = await fetch("/api/health", { cache: "no-store" });
+    if (!res.ok) return false;
+    const data = await res.json().catch(() => ({}));
+    return Boolean(data?.apiConfigured);
+  } catch {
+    return false;
   }
 }
 
@@ -159,7 +274,6 @@ function renderInline(text) {
 function renderMarkdown(src) {
   const lines = src.replace(/\r\n/g, "\n").split("\n");
   const out = [];
-  let inPara = false;
   let buf = [];
 
   function flushPara() {
@@ -167,7 +281,6 @@ function renderMarkdown(src) {
       out.push(`<p>${buf.map(renderInline).join("<br/>")}</p>`);
       buf = [];
     }
-    inPara = false;
   }
 
   for (const line of lines) {
@@ -193,7 +306,6 @@ function renderMarkdown(src) {
       continue;
     }
     buf.push(line);
-    inPara = true;
   }
   flushPara();
   return out.join("\n");
@@ -237,7 +349,7 @@ function suggestTopic() {
 }
 
 function wireEvents() {
-  $("#assemble").addEventListener("click", assemble);
+  $("#generate-draft").addEventListener("click", generateDraft);
   $("#copy-prompt").addEventListener("click", copyPrompt);
   $("#suggest-topic").addEventListener("click", suggestTopic);
   $("#draft-input").addEventListener("input", renderPreview);
@@ -249,11 +361,24 @@ function wireEvents() {
   });
 }
 
-function init() {
+async function init() {
   try {
     loadData();
     populateDropdowns();
     wireEvents();
+    STATE.apiConfigured = await detectApi();
+    if (!STATE.apiConfigured) {
+      // No server-side key — hide Generate, keep Copy prompt as the path.
+      const gen = $("#generate-draft");
+      if (gen) gen.hidden = true;
+      const cardHead = document.querySelector(
+        "section[data-step='4'] .card-head p"
+      );
+      if (cardHead) {
+        cardHead.innerHTML =
+          "Server-side generation is off (no API key). Use <strong>Copy prompt</strong> and paste into Claude.";
+      }
+    }
   } catch (err) {
     document.body.innerHTML = `<pre style="padding:32px;font-family:monospace;color:#ff9a9a;white-space:pre-wrap;">Failed to load:\n${err.message}</pre>`;
   }
