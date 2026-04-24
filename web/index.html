@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BTD Newsletter Studio — Matthew Brown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-ambient" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grain"></div>
+    </div>
+
+    <div class="app">
+      <header class="hero">
+        <div class="chip">
+          <span class="chip-dot"></span>
+          Being · Thinking · Doing
+        </div>
+        <h1 class="display">
+          Newsletter <span class="display-italic">studio</span>
+        </h1>
+        <p class="lede">
+          Pick a topic, a guest, a format — and get a newsletter draft in
+          Matthew's voice.
+        </p>
+        <div class="hero-meta">
+          <span>v0.1</span>
+          <span class="dot-sep">·</span>
+          <span>Local demo</span>
+          <span class="dot-sep">·</span>
+          <span>No API key required</span>
+        </div>
+      </header>
+
+      <main class="panels">
+        <section class="card" data-step="1">
+          <aside class="step-badge">
+            <span class="step-num">01</span>
+            <span class="step-rule"></span>
+          </aside>
+          <div class="card-body">
+            <header class="card-head">
+              <h2>Topic &amp; format</h2>
+              <p>What is this issue about, and where will it run?</p>
+            </header>
+            <div class="grid two">
+              <div class="field">
+                <label for="topic">Topic</label>
+                <div class="row">
+                  <input
+                    id="topic"
+                    type="text"
+                    placeholder="e.g. Why capable teams still miss deadlines"
+                    autocomplete="off"
+                  />
+                  <button
+                    id="suggest-topic"
+                    class="icon-btn"
+                    title="Suggest a topic"
+                    aria-label="Suggest a topic"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 12a9 9 0 1 1-3.5-7.1"/>
+                      <path d="M21 3v6h-6"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="format">Output format</label>
+                <select id="format"></select>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" data-step="2">
+          <aside class="step-badge">
+            <span class="step-num">02</span>
+            <span class="step-rule"></span>
+          </aside>
+          <div class="card-body">
+            <header class="card-head">
+              <h2>Podcast guests</h2>
+              <p>Pick one or two guests — their transcripts feed the draft.</p>
+            </header>
+            <div class="grid two">
+              <div class="field">
+                <label for="guest1">Guest 1</label>
+                <select id="guest1"></select>
+              </div>
+              <div class="field">
+                <label for="guest2">
+                  Guest 2 <span class="muted">— optional</span>
+                </label>
+                <select id="guest2"></select>
+              </div>
+            </div>
+            <p class="hint">
+              Two different guests strengthen the evidence. Leave Guest 2 as
+              "none" for a single-guest issue.
+            </p>
+          </div>
+        </section>
+
+        <section class="card" data-step="3">
+          <aside class="step-badge">
+            <span class="step-num">03</span>
+            <span class="step-rule"></span>
+          </aside>
+          <div class="card-body">
+            <header class="card-head">
+              <h2>The big idea</h2>
+              <p>The working concept — and your specific angle.</p>
+            </header>
+            <div class="field">
+              <label for="theme">Working concept</label>
+              <select id="theme"></select>
+            </div>
+            <div class="field">
+              <label for="angle">
+                Your specific angle <span class="muted">— optional</span>
+              </label>
+              <textarea
+                id="angle"
+                rows="3"
+                placeholder="A quote, a client observation, a story from the week — anything you want the draft to lead with."
+              ></textarea>
+            </div>
+          </div>
+        </section>
+
+        <section class="card card-generate" data-step="4">
+          <aside class="step-badge">
+            <span class="step-num">04</span>
+            <span class="step-rule"></span>
+          </aside>
+          <div class="card-body">
+            <header class="card-head">
+              <h2>Generate</h2>
+              <p>
+                The app assembles a prompt with the voice profile + selected
+                transcripts. Paste it into Claude, then paste the response into
+                the preview below.
+              </p>
+            </header>
+            <div class="actions">
+              <button id="assemble" class="primary">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/>
+                  <path d="M14 4l-2.5 5L6 11.5 11.5 14 14 20l2.5-6L22 11.5 16.5 9z"/>
+                </svg>
+                Assemble prompt
+              </button>
+              <button id="copy-prompt" class="secondary" disabled>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span class="btn-text">Copy prompt</span>
+              </button>
+              <span id="prompt-meta" class="prompt-meta"></span>
+            </div>
+            <details id="prompt-details" class="prompt-box" hidden>
+              <summary>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="chev"><polyline points="9 18 15 12 9 6"/></svg>
+                View assembled prompt
+              </summary>
+              <pre id="prompt-output"></pre>
+            </details>
+          </div>
+        </section>
+
+        <section class="card" data-step="5">
+          <aside class="step-badge">
+            <span class="step-num">05</span>
+            <span class="step-rule"></span>
+          </aside>
+          <div class="card-body">
+            <header class="card-head">
+              <h2>Preview &amp; publish</h2>
+              <p>Paste the generated draft to see it rendered in Matthew's newsletter style.</p>
+            </header>
+            <textarea
+              id="draft-input"
+              rows="8"
+              placeholder="Paste the generated newsletter here…"
+            ></textarea>
+            <div class="actions">
+              <button id="copy-markdown" class="secondary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9h18"/><path d="M9 3v18"/>
+                </svg>
+                Copy markdown
+              </button>
+              <button id="copy-html" class="secondary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+                Copy as HTML
+              </button>
+              <button id="clear-draft" class="ghost">Clear</button>
+            </div>
+            <article id="draft-preview" class="preview" hidden></article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span class="footer-mark">BTD</span>
+        <span id="toast" class="toast" hidden></span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="prompt.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

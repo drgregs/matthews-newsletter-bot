@@ -1,0 +1,161 @@
+import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
+import { join, basename } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = fileURLToPath(new URL("..", import.meta.url));
+const CORPUS = join(ROOT, "corpus");
+const OUT = join(ROOT, "web", "data.json");
+
+const GUEST_META = {
+  "beingthinkingdoing-x-dmaris-coffman": {
+    name: "Dmaris Coffman",
+    bio: "Academic and historian; economic history and institutional behaviour.",
+  },
+  "beingthinkingdoing-x-jamie-andrews": {
+    name: "Jamie Andrews",
+    bio: "Entrepreneur and operator; scaling teams and high-performance culture.",
+  },
+  "beingthinkingdoing-x-mark-bishop-take-02": {
+    name: "Mark Bishop",
+    bio: "AI researcher; consciousness, decision-making, and the limits of machine thinking.",
+  },
+  "beingthinkingdoing-x-neil-laughton": {
+    name: "Neil Laughton",
+    bio: "Ex-Royal Marines Commando, Special Forces officer; entrepreneur and adventure-based leadership consultant. Author of 'Adventureholic'.",
+  },
+  "beingthinkingdoing-x-steve-chapman": {
+    name: "Steve Chapman",
+    bio: "Coach, artist and writer on creativity, improvisation and facing uncertainty.",
+  },
+  "beingthinkingdoing-x-steven-rhodes": {
+    name: "Steven Rhodes",
+    bio: "Leadership practitioner; operational excellence and high-stakes delivery.",
+  },
+  "beingthinkingdoing-x-tom-burnet": {
+    name: "Tom Burnet",
+    bio: "CEO / operator; leading through scale, uncertainty and major transitions.",
+  },
+};
+
+const NEWSLETTER_META = {
+  "2025-12-christmas-struggles-books": {
+    label: "Dec 2025 — Christmas: struggles, books, egg nog",
+    date: "2025-12",
+  },
+  "2025-11-productivity-trap": {
+    label: "Nov 2025 — What I'm struggling with / productivity trap",
+    date: "2025-11",
+  },
+  "2025-10-multiple-personalities": {
+    label: "Oct 2025 — Three of you / 99% / hedges",
+    date: "2025-10",
+  },
+  "2025-09-seasons-pre-mortems": {
+    label: "Sep 2025 — Seasons / pre-mortems",
+    date: "2025-09",
+  },
+  "2025-08-resilience": {
+    label: "Aug 2025 — Resilience / Stockdale",
+    date: "2025-08",
+  },
+  "2025-thought-piece-01-micro-moment-mindfulness": {
+    label: "Thought piece — Strategic systems for micro-moment mindfulness",
+    date: "2025-00",
+  },
+};
+
+function stripExt(name) {
+  return name.replace(/\.[^.]+$/, "");
+}
+
+function stripFilenameSuffix(name) {
+  return name.replace(/\s*\(\d+\)$/, "");
+}
+
+async function readDirFiles(dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  return entries.filter((e) => e.isFile()).map((e) => e.name);
+}
+
+async function main() {
+  const bio = await readFile(join(CORPUS, "bio", "about-matthew.md"), "utf8");
+
+  const newsletterFiles = await readDirFiles(join(CORPUS, "newsletters"));
+  const newsletters = [];
+  for (const f of newsletterFiles) {
+    if (!f.endsWith(".md")) continue;
+    const id = stripExt(f);
+    const content = await readFile(join(CORPUS, "newsletters", f), "utf8");
+    const meta = NEWSLETTER_META[id] ?? { label: id, date: "0000-00" };
+    newsletters.push({ id, label: meta.label, date: meta.date, content });
+  }
+  newsletters.sort((a, b) => b.date.localeCompare(a.date));
+
+  const transcriptFiles = await readDirFiles(join(CORPUS, "transcripts"));
+  const guests = [];
+  for (const f of transcriptFiles) {
+    if (!f.endsWith(".txt")) continue;
+    const key = stripFilenameSuffix(stripExt(f));
+    const meta = GUEST_META[key];
+    if (!meta) {
+      console.warn(`[build-data] No meta for transcript: ${f}`);
+      continue;
+    }
+    const content = await readFile(join(CORPUS, "transcripts", f), "utf8");
+    guests.push({
+      id: key,
+      name: meta.name,
+      bio: meta.bio,
+      transcript: content,
+    });
+  }
+  guests.sort((a, b) => a.name.localeCompare(b.name));
+
+  const data = {
+    generatedAt: new Date().toISOString(),
+    bio,
+    newsletters,
+    guests,
+    themes: [
+      "Define what not to do first",
+      "Saying No — Not me, Not now, Not ever",
+      "Timeboxing and the daily plan",
+      "Kanban for forward visibility",
+      "Pre-mortems over post-mortems",
+      "Rules-based Stoic living",
+      "Values clarification / Circle of Dignity",
+      "Batch processing vs context-switching",
+      "Productivity traps and self-reinforcing behaviours",
+      "Micro-moment mindfulness",
+      "Weekly Preview and review cycles",
+      "Reducing managerial burden through self-managing teams",
+    ],
+    formats: [
+      { id: "monthly", label: "Monthly 'Three Things' newsletter" },
+      { id: "thought-piece", label: "Thought piece (single long-form idea)" },
+      { id: "linkedin", label: "LinkedIn newsletter (punchier, shorter)" },
+      { id: "email-short", label: "Short email (one Thing only)" },
+    ],
+  };
+
+  await mkdir(join(ROOT, "web"), { recursive: true });
+  await writeFile(OUT, JSON.stringify(data, null, 2));
+
+  const jsPath = OUT.replace(/\.json$/, ".js");
+  await writeFile(
+    jsPath,
+    `// Auto-generated by scripts/build-data.mjs — do not edit by hand.\nwindow.BTD_DATA = ${JSON.stringify(
+      data
+    )};\n`
+  );
+
+  const kb = (JSON.stringify(data).length / 1024).toFixed(1);
+  console.log(
+    `[build-data] Wrote ${OUT} + ${jsPath} — ${newsletters.length} newsletters, ${guests.length} guests, ${kb} KB`
+  );
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

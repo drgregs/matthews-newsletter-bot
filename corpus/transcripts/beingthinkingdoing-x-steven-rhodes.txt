@@ -1,0 +1,640 @@
+Matthew Brown (00:00.152)
+of time. I did actually with my first guest, I got 20 minutes in and went, shit, sorry. I hit record twice. So it's actually, we have to start again, but let's not do that with you. So just a couple of things before we start, just to go through what happens, we're going to have a conversation now. And during the conversation, if any, at any point you go, yeah, I think I'd like to take that out. Just say, Matthew, can I take that out? And my producer, Greg, will pick it up and he'll take it out. If...
+
+Steven Rhodes (00:00.409)
+Hahaha.
+
+Steven Rhodes (00:06.211)
+Yeah
+
+Matthew Brown (00:29.262)
+thing to if you go, I think I can come up with a better response to that. Do you mind asking again or can you frame it slightly differently, Matthew? I think I've got something more interesting to say. Please just say that and we will edit out the original thing and put in the new thing. So it's all pretty editable. The other thing is nothing goes out until you've seen the whole thing all the way through and you've said, yeah, that's fine. For obvious reasons, right? So we'll record some
+
+Steven Rhodes (00:54.041)
+Okay.
+
+Matthew Brown (00:59.246)
+now which will be edited based on your input. I will then afterwards, when we know what the content is, record a one minute intro which goes right at the beginning. And that plus the thing we do now is the whole thing. You'll get sent that. And actually one of the guests, we had a little bit of to-ing and fro-ing but it's all fine. You you have to be comfortable with what's going out for personal and professional reasons. And does that make sense as a process?
+
+Steven Rhodes (01:09.859)
+Mm-hmm.
+
+Steven Rhodes (01:22.817)
+Okay.
+
+Steven Rhodes (01:26.337)
+It makes perfect sense. only other I'm sorry, I've got no questions on that. That all makes perfect sense. I'm just going to pull that curtain forward a little bit. Number one in a moment. I've got earphones on at the moment because the notes recommended earphones. If you think it can work without earphones, let me know. But.
+
+Matthew Brown (01:34.808)
+Yes.
+
+Matthew Brown (01:46.494)
+Why don't we try it without... Because the sound sounds OK, not brilliant, I would say. What's your option two?
+
+Steven Rhodes (01:49.591)
+Okay.
+
+Steven Rhodes (01:53.52)
+Well option two is to decouple earphones which I'll do now.
+
+Steven Rhodes (02:02.223)
+Can you hear me?
+
+Matthew Brown (02:04.194)
+Yes, can hear you perfectly. Can you hear me?
+
+Steven Rhodes (02:06.307)
+Good, good. I'll put the sound up a little at this end then.
+
+Steven Rhodes (02:13.951)
+And if you can speak.
+
+Matthew Brown (02:17.888)
+Yeah, so can you hear me okay now?
+
+Steven Rhodes (02:19.755)
+I can hear you, that's fine. I'm going to pull this curtain forward a little bit.
+
+Steven Rhodes (02:31.226)
+And the only other thing is just, yeah.
+
+Matthew Brown (02:31.406)
+I
+
+Steven Rhodes (02:35.747)
+The other thing is to say, I will tend to ramble. So likewise, if you think that answer was hopelessly vague, off point, or simply too discursive, just cut me short. That will be fine.
+
+Matthew Brown (02:51.022)
+You're a barrister, Stephen. You're here for your discursiveness. That's why we got you on.
+
+Steven Rhodes (02:54.191)
+Well, you asked for it.
+
+Matthew Brown (03:01.07)
+You're gonna get it, right? Okay, so what we'll so let's get let's just get started. What I'm gonna do is we'll so we're recording now we'll pause and the intro will say Which I haven't yet recorded will say
+
+Steven Rhodes (03:06.776)
+Okay.
+
+Matthew Brown (03:17.166)
+in a world where risk and public policy and data, et cetera, et cetera, et cetera. Welcome to my conversation with Stephen Rhodes. So I will start this bit now. Oh, actually, there is a little bit of an echo now on the thing.
+
+Steven Rhodes (03:26.423)
+So I will start this bit.
+
+Matthew Brown (03:35.98)
+Let's just crack on.
+
+Steven Rhodes (03:36.217)
+There was no echo at this end.
+
+Matthew Brown (03:40.526)
+Okay, I think it's when I speak. Can you hear that echo there?
+
+Steven Rhodes (03:45.763)
+You're very clear.
+
+Matthew Brown (03:47.457)
+Okay.
+
+Matthew Brown (03:52.534)
+I wonder if... I think it's fine. Let's just go with it. So what I'm going to do now is I'm going to say, Stephen, welcome to the show. Great to have you on. You'll say, Matthew, I cannot tell you how overjoyed I am to be here. And I'll just then do a short intro and we'll get into it. So my short intro will be in one way or another unreliable. And I'll say, does that cover it? You might want to add something or not, but we'll just make it a conversation from there.
+
+Steven Rhodes (04:05.186)
+Thank
+
+Steven Rhodes (04:09.935)
+and from happy.
+
+Steven Rhodes (04:17.005)
+Okay.
+
+Matthew Brown (04:22.176)
+Okay, slow-team.
+
+Matthew Brown (04:29.174)
+Stephen, welcome to the show. Great to have you on.
+
+Steven Rhodes (04:32.365)
+Matthew, it's a genuine delight, it always is. So thanks for having me.
+
+Matthew Brown (04:36.994)
+Well, let's just do a quick intro for the viewers and listeners. So Stephen Rhodes is Assistant General Counsel at Allegis Group. I think it's worth saying speaking in a personal capacity today, rather than professional. And you've had an interesting journey to be here. You've been a barrister, you've worked as a regulator, you've worked in insurance, reinsurance, and you're sitting at the interesting confluence of...
+
+Steven Rhodes (04:53.519)
+you have an interest in.
+
+Steven Rhodes (05:00.515)
+you.
+
+Matthew Brown (05:05.26)
+data, privacy, technology, and public policy. And I think that's what's going to make it an interesting conversation today. Do think I've adequately summed up who you are and what you're doing?
+
+Steven Rhodes (05:06.839)
+technology and public policy.
+
+Steven Rhodes (05:19.591)
+You've made me sound considerably more interesting than I am in real life, but thank you very much for that. I'll endeavour to reach those standards. Let's see what I can come up with.
+
+Matthew Brown (05:31.02)
+Let's see, maybe it'd be interesting to start on how you got here. mean, just as an observation, I know plenty of people who have done one thing all their lives, all their professional lives, pretty much. But the most interesting people I know tended to sort of jump around, dot around a little bit in terms of industry, in terms of focus. And you seem to fall into that category. I just wondered if you could just give us a minute on how you got here.
+
+Steven Rhodes (05:59.258)
+So, well, I first of all started off by not doing law as a first degree, which I think is important. I did theology as a first degree, which is unfashionable, but an interesting subject. I then went, then became a barrister, as a lot of theologians do. And I started off in insolvency law, which was fun. Insolvency has a lot of technical legal issues and a lot of human interest too, brings the two together.
+
+But I didn't get a tenancy at the end of my second six months of pupillage, as it's called, our traineeship period. And I, what's called squatted for a bit, in other words, sort of made myself useful, but not sufficiently employable. And then shortly after that, I got a job working for a firm which no longer exists, probably a good thing too, working on insurance law. And from then I went into reinsurance.
+
+via a time spent with the regulator. So I had four and a half years really as a regulator of retail financial services, the things that people buy and sell for their own purposes, not at the industrial and financial level. And from then I went on to be a reinsurer and I really had very little idea, even though I'd regulated the market for four and a half years, exactly what reinsurers do because they sit there as sort of substrate.
+
+of the financial system and they are necessary and valuable in my view. Lots of insurers might disagree, but they are necessary and valuable. They've brought down the costs of retail products, particularly life and health insurance in this country, probably more than any other factor, I would argue. That might be something for later. And then after a number of years really working in reinsurance, I got slightly itchy feet.
+
+and left in order to take part in a startup for a fuel device. Now fuel devices are notoriously sort of snake oil issues, but this had some good scientific basis behind it. And I worked on that for a number of years, but there's, if there's a good time to launch a new business, it's not a year after a financial crash or rather a year before a financial crash. So.
+
+Steven Rhodes (08:27.407)
+So we started off with Joy in our Hearts and then suddenly found credit quite difficult to come by. And I worked on that for a number of years and then worked freelance, which is, you know, it's very hard work. And then GDPR really brought me back in-house. So I'd been working in data and data privacy for a long time now.
+
+For over 25 years, I would say I've had a specialization in it and it's not casual. I didn't become a GDPR expert overnight, which a lot of people did. And I've worked in that since. And I've also kept a side interest, which I'm on a panel of the ABI, which deals with genetics and insurance. And obviously I can't speak for them either, but I've still kept up that interest as you pointed out in data.
+
+how it affects people, the products they buy, also sometimes the financial planning decisions that they have to make.
+
+Matthew Brown (09:34.52)
+That's interesting. maybe when I said dotting around, maybe there's more of a strategy, more of a theme tying it together than I initially alluded to. I was wondering if you could...
+
+Steven Rhodes (09:38.179)
+So figure out maybe that's warm.
+
+I was wondering if you could...
+
+Matthew Brown (09:45.528)
+Just talk about how you've evolved personally. I mean, just to sort of set the structure for the session today, we're gonna talk about three bits. We're gonna talk about being, thinking, and then doing. So the being bit is you, what goes on in your heart, if you like. The thinking bit is mental models and how you form judgment. And the doing bit is how you achieve impact in the world. So the first bit, the being bit. Be interested to know how, as a barrister, that's about making a case.
+
+Steven Rhodes (09:50.351)
+Mmm.
+
+Matthew Brown (10:13.48)
+and being in data is really minutiae. I just wondered how you had seen your own personal journey develop, have you gone through that? What's changed in you in terms of your understanding?
+
+Steven Rhodes (10:29.465)
+Well, I think the first thing is I'm no longer at what's called the independent bar. I don't put on a wig. I don't go into court. I don't draft pleadings and I don't take sets of instructions in pink string and do them back up again. You know, when I finished the case. So I've worked most of my career what's called in house. And that I think generates a particular set of skills and assumptions. You have to work with people.
+
+on an ongoing basis for months and years rather than just seeing them for the period of that case. You have to build relationships within a company. Frequently in my particular position, I've had a compliance role. Compliance people are never particularly popular because we are in some sense the police and in any case we're a cost centre and sometimes a cost centre which generates further costs. So there's always
+
+an element of persuasion. In that sense, the advocacy hasn't changed. Advocacy is still a core skill of what I do, and it is about persuading people that this is in fact in the best interest of the business. There is a way that we can do it and the way that I will look at to ensure that what we need to do can be done efficiently and, you know, and with the interests not only of the public interest behind the regulation.
+
+but also the business at heart. And I would say nearly all regulation and all good regulation aligns very closely just to doing your job properly in the first place. If you're doing what you should be doing, you are overwhelmingly likely to be compliant. It's only when you go off the rails or feel that you need to do something extremely experimental that you tend to cause trouble.
+
+Matthew Brown (12:25.614)
+Well, we'll maybe talk about, there's a few recent cases in the UK where one could argue there's been a failure of regulation. And there's obviously a difference between how much regulation do we need and when we have it, how well is it done? And we'll maybe touch on that in a minute. How do you find it?
+
+Steven Rhodes (12:37.208)
+Indeed.
+
+Matthew Brown (12:43.404)
+So you're saying there should be a strong alignment between I'm policing what you're doing, but doing the right thing should not be very far away, instinctively anyway. How do you find that in a commercial organization? Is that an easy conversation to have or not?
+
+Steven Rhodes (13:00.931)
+But it's often said that culture beats rules every time, and that's absolutely true. A regulator is looking overwhelmingly, I would say, to see that the culture within an organization is conducive to the regulations being put into effect and conducive to good behavior. So wherever I've gone, I've worked on the culture first, and that has involved things.
+
+such as for instance when I first arrived in my current job I delivered classroom training personally to roughly 400 people and when I initially started that people within my department said is this the best use of your time you know going out to people and delivering this face to face and I said well yes because it's about visibility and it's about people being confident that there's somebody that they could talk to.
+
+because in compliance you don't want to lay down the law and make people petrified because if people are just scared of doing the wrong thing, they will freeze up, they won't give you the information you need. If there's been a breach, they won't tell you for instance, they will just clam up. You can't have that. So you need to work on culture. Where I find issues develop that undo that are down to incentives.
+
+So when people are incentivized to do a particular behavior on the one hand, but the management is always is also saying we take compliance very seriously on the other, where those two do not align is where you get problems. And I would introduce a regulatory principle. And regulatory principles are fairly rare, but I would introduce one to say there is a presumption of non-competitive
+
+when you introduce an incentive which acts against the purpose of a regulation.
+
+Matthew Brown (15:05.175)
+So would you be thinking of, so I'm thinking particularly of, mis-selling scandals in the retail financial services industry in the UK.
+
+car loans is, I get three or four emails a day about car loan, how I can become wealthy just by chasing these people up. But is that sort of thing you're thinking about where the commercial incentives within the organisation is to flog as much of this stuff as possible, package up the loans and get it off the book onto some other porcelain down the road. So there's a strong element of commercial pressure there and an absolute failure to it. So if your presumption of non-compliance had been applied to that, that would never have happened.
+
+Steven Rhodes (15:21.689)
+Bye.
+
+Steven Rhodes (15:37.583)
+Bye.
+
+Matthew Brown (15:46.968)
+Would it? Because it couldn't have happened.
+
+Steven Rhodes (15:47.44)
+I would, yes, I would have said not. Others who were working in the policy department where I was a regulator might have disagreed. But let's look at life insurance, which is something that I know quite a lot of and compare it to car loans. So what do we have in car loans? had largely one of the few remaining unregulated markets because it was pure credit. Most credit arrangements were not seen as investments.
+
+They were in a separate rule when the financial regulation first started, they were governed by the Consumer Credit Act and not by any of the Financial Services Acts. So they were separate. And when I first started again, we knew that life insurance was sold by commission and that was upfront commission. And you could very clearly see that the products which had the highest upfront commission were the products which
+
+sold the most, unsurprisingly, you know, who would have guessed. Now at the time the policy thinking on that was, well that's true but it doesn't necessarily follow that simply because somebody is getting a higher commission on this, it doesn't necessarily follow that they will recommend that product. There are other ways of creating a good broker or a good salesperson.
+
+Matthew Brown (16:48.622)
+would have guessed.
+
+Steven Rhodes (17:14.379)
+And one of those is training and competence in particular and disclosure on the other. You you disclose the details of this deal to the consumer. For my sins, and I must have been a very bad person at one stage, I had to draft the non-life disclosure rules for products. That's things like unit trusts at one point. My hands were slightly tied because I had to follow closely the previous.
+
+disclosure rules. But I can remember writing these things out and thinking, I'm quite close to these products. I know how they work. But no one is going to read this and take this on board fully unless they are extremely knowledgeable about these products. But it was felt that disclosure was important. And I think there was a certain amount of political culture at that time, which was very much saying
+
+You know, the free market depends upon people making free decisions. We give them the information. They choose the right product. But the reality was just too complicated for most people who were not working in this area. And in fact, in some cases, it was too complicated for people who were working in that area. I actually witnessed an actuary buying his own life insurance. He was sitting at the pricing table with other actuaries around him.
+
+And he had the phone there on his... He said, okay lads, what am I going to get? He said, I've got legal in general quoting me at 38 quid a month and I've got Norwich Union quoting me at 43 quid a month, but they'll cover me for all permanent... I'll sod it, I'll get legal in general. Wasn't quite his... But the rhythm of speech, you know, only one word is outstanding in that sentence from the original. And if he...
+
+who had, by the way, both the spreadsheets for those products on his laptop, they were both our clients at the time. If he couldn't do it by disclosure, then nobody could. So that regime, which was based upon training, competence and disclosure, which were the stage where the two pillars was insufficient. And what has gradually changed over the years is that more and more products have had their
+
+Steven Rhodes (19:38.074)
+commission structure changed so that you can no longer get big upfront commission. And the missale of these loans, know, one of the last areas in which people could have an incentive basically to sell this particular product. And as you point, you know, high tail it, or particularly in the case of individuals who sold the product, where they got an individual bonus for doing so.
+
+there was a misalignment, you know, that affected their judgment as a human being. The company picked up the tab and is now picking up the tab for the problems. But when these lanes were missold at the time, that was down to an individual car salesman with an individual client who was going to get some extra money in his account at the end of the month. And who really didn't have to worry about the downside because the downsides were distributed to the firm.
+
+the company that he was working for.
+
+Matthew Brown (20:40.142)
+Yeah, it's interesting, isn't it? And I wonder whether there's a structural problem here, which I don't think we can go back to how things were. So I'm thinking particularly of wholesale financial services pre-Big Bang in the UK, where for those on the podcast too young to remember such things, was a different structure of things and...
+
+Steven Rhodes (20:56.911)
+I've got two young people practicing.
+
+Steven Rhodes (21:02.383)
+There was a different structure thing.
+
+Matthew Brown (21:05.048)
+firms tended to be partnerships, not incorporated companies. So they were on the hook for...
+
+any costs associated with the bad decisions they made. Post-Big Bang, they tended to be much bigger incorporated companies. So directors actually had limited liability for the actions they took. And that shift in itself, which may have been put in place for good reason, separated very clearly individuals from the folly of their decisions. And just going back to your thing of incentives, if you have that sort of asymmetry where you can make out like bandits, but you're never on
+
+the hook for anything, people will always respond to those incentives. Even the best person in world would have their head turned. I just wonder whether across the board within regulation, is there any...
+
+And I'm thinking particularly in the water industry, is there any movement to make directors of companies individually liable for the misdeeds the company undertakes to sort of remove the limited liability thing? that happening? Should it happen, do you think?
+
+Steven Rhodes (22:12.303)
+It's a really tricky one, Matthew. So the reason it's tricky is because it exists on a macroeconomic scale as opposed to a microeconomic scale. I mean, the reason the Big Bang came in was London needed to emulate Wall Street and Wall Street had gradually dissolved all its partnership model banks and replaced them in nearly all occasions with
+
+proprietary banks, something with a shareholder structure and employees, which did exactly as we've described. It split the liability onto one hand, the big corporate entity and allowed the salespeople, the people on the trading floor, freedom from liability to take risks which otherwise they would not have taken. With the caveat, they don't want to get fired because these are lucrative jobs which...
+
+there's a lot of competition for. And that led to a lot of growth. We had booms in the 80s in the US and in the UK. Of course, the UK's lasted for the eighties. We had one of the first financial crashes at the end of the eighties. Sorry for the cough. And in all of these cases, that splitting out of that liability,
+
+set people free to make an awful lot of money and to grow the economy substantially. How we put that genie back in the bottle, I'm not sure. I'm not an economist. But certainly in the days when banks were partnerships, it wasn't merely that you lost your job. It was that you lost your entire financial wealth. You you lost your house. You lost everything was online.
+
+Naturally, therefore, in a situation like that, people made much more cautious decisions. Now, I don't think we can undo limited liability companies, but I think we can relax some of the rules on these. I'm not a company lawyer. You can tell I'm embarrassed because I'm giving a disclaimer about what I'm saying now. I'm not a company lawyer. I don't hold myself out as a company lawyer. But I was looking at...
+
+Steven Rhodes (24:35.599)
+an example from the excellent Dan Needle. don't know if you follow him at all, the tax advisor. And he was talking about a London restaurateur who had gone through about 30 different companies which ensured that none of his staff were paid. His waiters, his chefs, you know, these people, they were working overtime. He was, you know, forcing him into very, very high.
+
+contract all the time saying we're getting overtime for this and you know that the money is coming and he'd set up something like 30 companies some of them had absolutely no trading whatsoever and it turns out that there's very little we can do about this man because people have been seeing the wrong company and transfer the assets over into another company. Now there are supposed to be rules about this
+
+or supposed not to do a transaction at an undervalued, for instance. In other words, you know, just shifting assets to people who aren't paying for them. Yet it seems that the regulators and the government bodies that are charged with investigating this are not really in a position to do much about this. I would have thought we should make it easier in some situations to be able to what's called pierce the corporate veil.
+
+which is a rather, if I'm perfectly honest, rather mimsy phrase used by lawyers to talk about undoing a company structure. know, where someone's transferring assets regularly from one company to another with no reason for doing so. Where they're creating companies which are not trading, you know, where they have a history of not payment, where you put all these things together. I think you should be able to have a cumulative case to say, look, the man in this particular case, all the same person,
+
+all the same sorts of business, all the same areas. This is a common enterprise and there's fraud going on. I think it should be easier to do that in some situations. And that would restore a little bit of that liability. When you do it at the financial stage, I'm not sure that you can unwind things, but I think you can gradually bring in new regulations which are going to restrict the liability going forward.
+
+Steven Rhodes (26:59.683)
+Hence my proposal of a principle to say that you cannot bring in incentives which work against the purpose of a regulation.
+
+Matthew Brown (27:07.798)
+It's almost like the Hippocratic oath. So first do no harm. If you're in a job where you can do harm, first please don't. Maybe that as a founding principle underpinning the whole thing might be a useful approach. And I mean just to sort of think through it more. The thing is you're talking about piercing the corporate veil, which is a mimsy phrase. I've never said it before, but I feel mimsy saying it.
+
+Steven Rhodes (27:19.151)
+Yeah.
+
+Matthew Brown (27:34.242)
+That's changed the Companies Act. It doesn't require earth shattering change across the board. It's amendments and it needs to be framed carefully. I don't know. Let's maybe come back to that and we'll talk about other.
+
+Steven Rhodes (27:45.839)
+Mm-hmm.
+
+Matthew Brown (27:48.344)
+failures of regulation later on. think I wanted to move on to thinking, forming of judgment, uncertainty, institutional decision making is the thinking part of the conversation today. And I'd be very interested to explore how lawyers think about risk. But as an aside, as I was preparing for this call, I was wondering if you could give the uneducated I.E.B. just a quick...
+
+Steven Rhodes (28:13.737)
+gives the uneducated eye.
+
+Matthew Brown (28:17.484)
+working definition, what's the difference for you between risk and uncertainty? Do you have something in mind? Because people use the two things like they're interchangeable. I'm sure they're not.
+
+Steven Rhodes (28:17.935)
+What's the difference between risk to you, between risk to others?
+
+Steven Rhodes (28:24.931)
+them.
+
+Well, I would say the difference between risk and uncertainty is that uncertainty is a factor within risk. risk is generally weighted according to two factors, the likelihood of occurrence and the severity of the outcome. How likely is this thing to happen? And if it does happen, is it going to be really bad for us?
+
+And on a rating of those two used to be done on a scale of one to four. It's now gradually on a scale of one to six or one to nine, depending upon who's offering it. And a risk is something that you assess and to a degree quantify. And when you say how do lawyers approach the risk, lawyers approach risk qualitatively.
+
+Lawyers do not price risk because, you know, we're not there to price and you really in most cases wouldn't want us to. But we are there to unpack what's implicit within a risk and to do a certain amount of scenario planning on how things could go wrong. And a lot of and we do that with using words. And you would say probably words are less accurate than figures, but we are currently, you know, living in the
+
+world of large language models where it turns out words have been able to deliver an awful lot of things which we thought they couldn't before. So those are the tools that lawyers use and their approach to risk is qualitative rather than quantitative and then they tend to defer therefore to somebody who is pricing that risk or assessing that risk with a greater degree of accuracy because it is those people
+
+Steven Rhodes (30:22.541)
+finance department usually or within an insurer usually the actuaries that are making the decision on what the effect is going to be on the company's financial position which in any trading entity is always going to be the final say it's going to be you know what how's this hitting our balance sheet how is this affecting our cash flow
+
+Matthew Brown (30:46.456)
+So.
+
+All right, so that's useful. risk is priceable, maybe uncertainty is not priceable. So things that fall into the risk, just to get my thinking straight, things that fall into the risk category would be, know, coin toss, casino games. Also anything in the insurance market, we have large data sets where you can sort of understand how things generally go. Right. So we know that in car insurance, a 19 year old male driver is more likely to end up in a hedge than a 50 year old.
+
+Steven Rhodes (31:01.08)
+Mmm.
+
+Matthew Brown (31:17.248)
+female drive, right? So there's all sorts of things we can do. Do you think it's the case that we've got really good at understanding priceable risk, you particularly within the insurance sector, but in business more widely? And the confidence we gain from that means that we don't really think enough about uncertainty. So I don't know if you've...
+
+Nicholas Nassim Taleb who wrote Anti-Fragility. He's written a number of books on, Fooled by Randomness was another one of his great books and he talks about the black swan. I think he, I don't if he came up with the phrase but he's popularized it. This idea that, yeah, this idea that we think this thing doesn't exist until you see it and you go, yeah does exist, Lord. And I just wondered...
+
+Steven Rhodes (31:43.311)
+you
+
+Steven Rhodes (31:48.527)
+Mm-hmm.
+
+Steven Rhodes (31:53.327)
+He did, that was his first book I think.
+
+Matthew Brown (32:05.826)
+is the focus on priceable risk within organizations and the competence that develops around that blinding us to the things that come along, to black swan events which we think are incredibly rare but maybe are less rare. We think are not too damaging but are incredibly damaging. How have you seen that sort of thinking between these two things evolve, if at all?
+
+Steven Rhodes (32:25.807)
+Well, I mean, this is well beyond my pay grade and I'm certainly not going to, I'm not going to, partly risk with Nicholas Tuller. But what I would point out is, to my mind, some of these events are not nearly as black swan as you think, because let's look at collateralized debt obligations and that same financial crash which put a kibosh on one element of my career.
+
+Matthew Brown (32:34.062)
+Good idea.
+
+Steven Rhodes (32:53.909)
+What we had was expert pricing standards of the risks, which basically placed so many layers of pricing and repricing on what was essentially a bad debt, that people were able to deceive one another by deceiving themselves that everything was fine.
+
+And how did they deceive one another by deceiving themselves? What I meant is, this is my reading of the financial crash, that people were placing a value on what their counterparty institutions were, the people that they'd lent money to. And they were assuming that their book of assets and values was at a certain point, where those same banks that had been making those loans.
+
+knew for themselves that when it came down to it their calculations were straw. So they had looked at their own bank they knew if they'd gone sufficiently high enough they would have been able to find someone saying okay yeah there's a bit of smoke and mirrors here you know we've made our asset base look more valuable you know by using some of these pricing conventions.
+
+And instead of saying, well, if we're doing this, you know, finance co over there that we're in hop by 2 billion two should be doing this as well. Why didn't they do that? Well, Matthew, because the incentives that were applicable in their business did, there was absolutely, you know, they were making a lot of money by, by shunting debts into a supposedly respectable format and pushing them off to their counterparties.
+
+the guys in finance co that they were lending the two billion were also getting a you know a handsome bonus on the bottom of it
+
+Matthew Brown (34:52.449)
+Yeah.
+
+And there's a fundamental thing as well, which you see in sort day-to-day transactions, which is the...
+
+information asymmetry between a seller and a buyer. So I've got a fantastic jag for you, Stephen, one careful owner. It's most visible in the car trade where the person selling the vehicle knows it's a piece of junk, but the buyer just doesn't. this applies in the car trade, but it applies in much more significant and important areas such as financial services and the rest of it as well. You see it all the time. Seller knows.
+
+Steven Rhodes (35:06.127)
+I'm sleep.
+
+selling the vehicle. Notice it's a piece of junk.
+
+Steven Rhodes (35:25.199)
+Thanks for watching.
+
+Matthew Brown (35:31.564)
+I just wondered if you had any thoughts therefore on the role of judgment in a data-driven, quantified world. We tend to lean heavily on the data. And we have tech guys who have mastered the spreadsheet to tell us what's really happening. Have you seen...
+
+Steven Rhodes (35:32.207)
+just wondered if you had any thoughts.
+
+Matthew Brown (35:52.27)
+a change in how organisations think about the use of judgement rather than purely data-driven decision-making? What have you seen change of anything?
+
+Steven Rhodes (36:02.735)
+you
+
+Steven Rhodes (36:06.401)
+That's a very good question. I would say 20 years ago, 15 to 20 years ago, the buzz was about big data. It's all about big data and, you know, the purchase and acquisition of enormous data sets, which you could then crunch to give you some really interesting outcomes. And then big data was fairly quickly replaced by smart data in which people said, no, you don't want to
+
+get large data sets. It's about data quality. And what little I've picked up on data science from hanging around actuaries over years certainly would endorse the latter view over the former. know, big data is frequently messy data.
+
+But we're now living in an AI world, which is supposedly giving us means of analyzing data and indeed setting off machines to analyze data, the like of which we've never seen before. And all of this is gradually degrading, I would say, the role of human judgment. I was talking earlier about the fact that lawyers use words.
+
+and that finance people who make the final decision use figures and price those figures. And I was saying the final decision must come down to them and that's right. The figures will always rule the roost in business. But I do think it's important to cultivate the skill of making decisions that are not purely technical.
+
+And I hate to say the word common sense because it's not really a common sense. It's more about having a quality discussion and ensuring that when you've talked through the various points and factors that are applicable in this, in the problem, that you've given everything a reasonable airing and have walked around the problem rather than just concentrating on the existing
+
+Steven Rhodes (38:22.607)
+technical standards which will deliver you a particularly certain outcome. You would say that, I mean, I've just illustrated this myself by talking at probably far too much length on this point. But I do think the ability of a company to make a decision in the round is being gradually squeezed out by ever more precise, but not necessarily accurate.
+
+technical products. You know the difference between precision and accuracy.
+
+Matthew Brown (38:56.962)
+Yeah, thanks.
+
+Yeah, so I'm just thinking back to one of my earlier podcast guests, so Mark Bishop, he's been a teacher, he's a teacher head and he's now chair of governance at a big school and he talks about the role of data in schools and he's, because everything is measurable nowadays and all the large data sets on performance and cognitive, it's all there but it doesn't seem to have led to better outcomes and you know part of his job is to steer the conversation away from that and I want to imagine part of your job is
+
+Steven Rhodes (39:07.407)
+Yes.
+
+Matthew Brown (39:30.476)
+to, and this might require a high degree of diplomacy on your part, to say, I know the data says that, but using judgment, I mean, you must have to say no to some things, right? Just no, and here's why. How do you navigate that particular challenge?
+
+Steven Rhodes (39:50.992)
+Well, you've always got to point out it's the computer says no problem, isn't it? And the I mean, the answer is that the data will be useful. And we were talking risk factors earlier. The data will be useful because it will disclose to you some interesting findings, but it will do so on a statistical basis. It's not going to necessarily pinpoint the individual within a group or one.
+
+perhaps it may, but it's going to largely on a, I mean, on a statistical basis and indeed AI works on a predictive basis. It doesn't work with certainties. It works on the greater likelihood of what's happening ahead. It's just so happens that that's how language works as well. But it can only ever inform, I think. And at some stage you're going to...
+
+human judgment to the problem. And I think the test is where the data says something that is so out of kilter with what you would get by exercising your human judgment, you must have the ability to pause the situation at that point and say, well, let's strip this out, enlarge this problem a little bit and see how we got to...
+
+a difference between these two. Why is the product saying something which is so counterintuitive? Is it saying something that's counterintuitive because in fact our intuition has been wrong all along? Perfectly possible. And something, you know, that's the potential real benefit of these products. But, you know, at how much does it jar? And if it does jar, and if it
+
+the product appears to be suggesting something to you which is setting your antenna twitching, well then you should be able to unpack that. And you should have the skills in your organization to be able to unpack that. Say, look, okay, the product says that, that's fine. But how do we know? I'm developing a policy on AI at the moment and the use of AI. And I think it can be sort of,
+
+Steven Rhodes (42:12.707)
+brought down to about three rules, which is, was this the right product in the first place? Are you keeping an eye on it? And now it's done its stuff, what were the outputs like? You know, you don't just buy this product and then accept everything that it produces for you. And I think it's that the risk of people doing that
+
+and simply following what either AI or any other technical product which will tell them that's the problem. It provides information, it informs your decision, but you still have to make a decision at the end and that's going to be based on factors which are not purely technical.
+
+Matthew Brown (42:58.286)
+That's really useful, Stephen. I think it carries us quite neatly into the third and final section today, which is talking about doing how to achieve, there's the being, there's the thinking, how to achieve real impact in the real world. You touched on that earlier, but I think I'm really interested in exploring a little more if part of your job is cultural change, you put in rules you like, et cetera, to dig into that a little bit more. I'm...
+
+Leading on from what you've just talked about, one of my earlier guests was Tom Burnett, who I believe you will know, who, I mean, super interesting guy. he talks about this a little bit. He says, because he's now a portfolio chair, he deals with lots of companies, and he's gone from being executive to being non-executive, trying to steer towards good outcomes. And he says the best people he works with are very low ego.
+
+meaning, high ego means this is my position, I'm going to stick to it to the end, the data supports it, we've got to get behind this, you know, that sort of behaviour, sort gung-ho corporate behaviour you see, the best people, he said the best people we work with, they are fully behind something until based on sound judgment, everything's changed and they go, actually, that was wrong, this is the way forward, and they detach themselves from the position they'd taken earlier.
+
+Does that sort of resonate for you based on your experience in the corporate world? Do you see good judgment based on that detachment or have you seen situations where people get so embedded in what they believe in that they're unable to detach and move in a sound direction? What have you seen?
+
+Steven Rhodes (44:42.319)
+I've seen both. I mean, I've seen some really appalling corporate decisions made. Anybody who talks to you about, you know, the rationality of the market being able to, you know, lead to constantly good outcomes, the invisible hand has been drinking too much of the Kool-Aid in my view. But to deal with specifically the circumstance which you gave about people, you know, what happens in
+
+that situation where someone is able to detach themselves from, you know, the out of control train. I would say that skill to be able to detach yourself is key to being any good advisor. And when you are an advisor, you know that you can only advise, you know, that again, the premium is always going to attach to the person who has to do.
+
+as opposed to the person that advises that, you know, that's why you will support them for this process up until that point. And so you do have to have that ability to, and stand your ground is the wrong term. You do have that ability to point out with clarity what the problem is and why it is likely to cause trouble further down the line. But I would say,
+
+that if you're really doing your job properly, you will know in advance of that decision when that problem is likely to occur. So when you first start on the project, you will say, OK, well, this looks good. But the risk factors to me are, well, the incentive perhaps of the CEO who's going ahead with this plan. You how much is his bonus this year dependent upon achieving this particular project? Because if it's
+
+if it's there, that's going to be a factor and he's not going to be as reasonable as he might be on that point. So that's looking at one thing, the personal incentives to him, then there's reputation, not just of the company, but of the people around it. And that reputation can cut both ways, you know, if they don't succeed in getting this deal or this acquisition over the line, that reflects badly on them.
+
+Steven Rhodes (47:06.799)
+If they do, and again, they can move on, and it's only picked up three years later, then that's something that also will be a factor. But I do think that if you are advising well, when the thing first starts out, you should be able to identify these risk points in advance and think things are going to get sticky if this happens or if that happens.
+
+Matthew Brown (47:35.512)
+So that's really useful. think one of the things, so in some of the workshops we talk about at Being Thinking Doing and we run for clients is, it's a stoic principle, premeditatio malorum, which is pre-mortem. So you're not thinking, what could go wrong? You're thinking, okay, the patient's dead, lying on the slab. Let's...
+
+Steven Rhodes (47:36.804)
+Yeah.
+
+Matthew Brown (47:59.086)
+Imagine what's gone wrong to lead to that and work backwards. So you start from the, don't think we're here in the now, what could go wrong today? You're thinking it's absolutely been a catastrophe, work backwards. Is that something that you have seen built into processes within some of the organizations you work with or do they tend to, it's kind of a...
+
+present bias, optimism bias, are known cognitive biases, know, the present will continue, it's going to be fine. Does it tend to be that or the pre-autumn I've just talked about? What have you seen?
+
+Steven Rhodes (48:36.815)
+I've not often actually in fairness come across situations where people have been utterly gung-ho and say, know, we're helpful, there's no, there's be no downsides to this, it can only possibly go right. Because perhaps I've been lucky, but also you've got to be a particular sort of person to believe that things will only ever go right. And so, you know, there are...
+
+one hopes there'll be comparatively few people to get to the top of the tree that they've had a consistently gung-ho approach to everything because it very rarely works out that way. But I mean, if I look for instance, the classic example, and I could talk a lot about this on pensions was equitable life, which now seems like ancient history, but within life insurance terms was only yesterday.
+
+And there, what did you have? You had a failure of governance really within the organisation in that the chairman was too supportive of the CEO at a particular period, arguably. A failure of regulation in that the government actuaries department was not intervening enough, arguably, when certain decisions were being made. And
+
+and a failure of decision making at the highest level where the CEO was completely overinflated with his own genius and appeared to select other people that likewise appear to be overinflated not only with his own genius but their own genius in supporting him. Now there were a lot of good individual actors involved in that but the whole momentum of the thing was swept up.
+
+and that I have to tell you the actuaries will blame it on the barristers because there was a legal opinion which said that these products you can combine your endowment product and your pension and this is possible but like any other leading council's opinion it was hedged around with a whole series of qualifications some of which indeed came to pass but it's common sense.
+
+Matthew Brown (50:40.558)
+you
+
+Steven Rhodes (51:03.471)
+So there's an indication that when the common sense factor is overruled, then you know you're in trouble. So to me, it was common sense that if somebody sold you a savings policy, used to be very popular, an endowment policy, and that was going to give you a certain amount of money when you finished paying into it. And someone was over here selling you a separate product, which was a pension.
+
+that you think, well, I'm paying money into the pension, I'm paying money into the endowment, I'll get double the money. What they effectively did in Equitable Life said, well, you're paying into that, that means you're going to get less here. Or, you know, perhaps arguably the other way around, you know, we're going to net off these contributions. That's just, that's offensive on a commerce. think, wait a minute, I'm paying twice, aren't I getting more? And Equitable Life's numbers are, well, you're playing Tyson Bellon.
+
+Matthew Brown (51:58.592)
+I'm get twice as much.
+
+Steven Rhodes (52:01.007)
+strictly speaking you're only playing one and a half. unsurprisingly when it got to the court lots of judges, by the way the judges pension scheme provider of additional benefits was in fact Equitable Life, no one ever mentions this rather awkward fact. yeah I know it's too late we can't open it up again. But it got all the way to the House of Lords and you know they've...
+
+Matthew Brown (52:21.964)
+You couldn't make it up.
+
+Steven Rhodes (52:30.671)
+They effectively said, look, you're paying for two products. You should get the benefit of two products. You shouldn't be netting this off. So that was a situation where actuarial standards, regulatory standards, legal opinion, know, all Rolls Royce stuff, all solid gold quality advice came together for a palpably wrong decision. Did anybody at any stage
+
+looked before and said, what if it all goes horribly wrong? Well, apparently not. What's interesting about that is that actuaries are professionally trained to assume that things are going to go horribly wrong. Because when they do go wrong in the life insurance sector, they go wrong within about three months. And then six months after that, you know, it's going to be disastrous. So.
+
+I mean, with my own person, I've never come across a decision as bad as that, but very few people would have come across a decision as bad as that. But these big decisions, as I say, involve element of self-deceit.
+
+Matthew Brown (53:30.733)
+Yeah.
+
+Matthew Brown (53:41.272)
+So maybe it goes back to the big ego thing we were talking about earlier. Maybe it's a classic combination. So I'm just thinking of the big disasters of the last 25 years. think of financial services, Bear Stearns, Lehman Brothers, long-term capital management, Enron, all these. mean, in every case, it's a failure of regulation. But in a lot of these cases as well, was massive egos. To your point about incentives, massive ego.
+
+Steven Rhodes (53:45.763)
+Mm.
+
+Matthew Brown (54:07.502)
+perverse incentive structure where the gains are privatized and the losses fall elsewhere, thank you very much, and failure of regulation. I wonder if those three are a classic case of this must go wrong sooner, it's going to blow up sooner or later, right?
+
+Steven Rhodes (54:21.711)
+It is. mean, investment banking, think, is always going to be tricky for regulators, always tricky for regulators, because investment banking attracts so many of the very brightest minds and certainly some of the most sociopathic. yes, although they're all going off into tech now, of course, but nonetheless. And so there's a lot of heavyweight
+
+Matthew Brown (54:43.096)
+Let's not name any names, Stephen.
+
+you.
+
+Steven Rhodes (54:51.691)
+intellectual and force of character behind banks doing what banks want to do. And you know you have to be extraordinarily tough-minded to and indeed you know personally weighty in order to stand up to that. And I think that's always a difficult thing for regulators to do and I think we should be you know
+
+should take that on board. It's not easy being a regulator of an investment bank. And they are paying for the very best lawyers, by the way, who see their regulators as there for the taking. So, I have a degree of sympathy there, but I would, well, as I said, we can't go back.
+
+But I think we should be looking at ways to unpack degrees of limited liability and grade the scale a little bit more. To my mind, we have this absolute standard of, know, we are piercing the corporate veil at that. And it's that crystallizing point that we, you know, we decide that we can unwind a whole company. Very rare that you get that. To my mind, more of a sliding scale to get there in terms of regulation would
+
+Matthew Brown (56:14.188)
+Yeah, so not so much of a binary position, is what we have now, which is your...
+
+Steven Rhodes (56:15.459)
+would be a better idea. Now I don't know if you do that by more undertakings from senior management. I don't know if you do it by financial deposits somehow.
+
+Matthew Brown (56:28.344)
+Yeah, interesting. Hold the feet to the fire. As I say, I like that approach, the sliding scale approach. I'm just looking at the time, Stephen, I'd like to release you to your day job, which is probably important to you. I just wondered if you could wrap up. And this may be too big a question to answer with any degree of brevity, but.
+
+Steven Rhodes (56:39.929)
+You
+
+You
+
+Matthew Brown (56:53.946)
+You're really in the world of data and tech to an extent now. I just wonder, are you broadly optimistic about, so I am a Luddite, so I'm terrified of everything more complicated than a 1970s calculator. But I wondered if you who is, you are embedded in that world, are you broadly optimistic about the future that's going to be created by all this stuff? Or are you anxious and ready to leave the country?
+
+Steven Rhodes (57:08.143)
+Mm-hmm.
+
+Matthew Brown (57:23.8)
+somewhere in between.
+
+Steven Rhodes (57:26.199)
+I suppose at the moment, well, the technology is one thing, the people who are deploying the technology and developing it is another. Anthropic released last week a new product which they maintain is able to determine the vulnerabilities in anybody's IT system. And so they've only released it to 40 trusted partners. Well, I quite like Anthropics.
+
+approach there which is you know to take a again a risk-based approach not just have this over to Vladimir Putin or or the Mafia. you know that's but how long will that information and indeed that technology remain in limited hands? Not tremendously long I think. I would want to see more international cooperation at the moment there is no international cooperation.
+
+from what I can see. There was a big panic about two or three years ago and people were looking at that and saying, know, Rishi Sunak set up the international meeting and launched it at Bletchley Park. And I think that was a good thing for him to do, but it hasn't really developed since then. So I come back to this idea.
+
+I'm sorry to be a one trick pony on this, it's the question is what are the incentives? So if you are a tech wizard at the moment, do you have any sense that it could go wrong or any indication of what the triggers would indicate when things might go wrong? And
+
+Steven Rhodes (59:20.951)
+unless you've thought in advance of when those things are likely to be and when it does happen that you don't look at your share price and think okay well we were going to do this at this stage but we're not going to do this now because you know there are problems that we can see coming around the corner and that we saw beforehand that come around the corner if you have this you know the strength of will at that point say okay we said we'd stop and we will stop
+
+then I would be more optimistic, but I don't see that at the moment. And our biggest problem, which is also a problem with anybody in compliance, is everybody else is doing it. So if your concern is, well, you know, we could be responsible here, stop development of this product, but those guys aren't going to, or the Chinese aren't going to, so we've got to keep up with them. Well, that...
+
+Matthew Brown (01:00:04.226)
+Yeah.
+
+Steven Rhodes (01:00:20.097)
+I mean, that's an arms race of a type which is written in real time and can develop considerably quicker than developing a new missile to launch a new nuclear warhead. So these are things which could develop within minutes rather than years. And the old sort two treaties and.
+
+nuclear non-proliferation treaties of yore were things which were argued over years. We don't have that at the moment. So there is the possibility that we can use these products correctly. But at the moment, all I see is Silicon Valley going hell for leather with a certain amount of encouragement from the White House that appears to have absolutely no grasp on this. Sorry to drift over into something political, but we are, it's Monday the 13th of April.
+
+And, you know, we're at an interesting time for the world. So I don't know, it's possible. It's perfectly possible and perfectly achievable that we can have, you know, a better regulated idea of AI than we do at the moment. What I would say though, is that as somebody who is using it more and more, I think
+
+The idea that it was going to put everybody out of business and have a massive effect on unemployment or employment is, I think, overstated. I'm using it. It's useful, but it still generates a lot of stuff which I will then need to work on myself. You just can't accept the output of this and send it out there. You do need to work on it. And it's interesting, you know, if you read AI output, you can tell pretty quickly that it's AI output.
+
+rather than somebody applying their mind to a problem. And it's not satisfactory for the purpose. It requires human input. It requires somebody to shape the ideas to my mind, to make it readable apart from anything else, but also to show that intelligence has been applied to the product, which is not purely redistributive. It's not just been a case of,
+
+Matthew Brown (01:02:32.706)
+Yes.
+
+Steven Rhodes (01:02:41.647)
+throwing the words around and assembling them in a new form. It's useful and I do believe it can lead to better economic growth, but it still certainly needs human input.
+
+Matthew Brown (01:02:55.266)
+That's what a positive way to wrap things up. There's still a role for humans, Stephen. Thank you. I was wondering whether we were going to end up in some sort of giant dystopian rabbit hole, but we've pulled ourselves out. And I think that's a really useful thing. I if I can sort of wrap up what we've talked about today. And I think you've...
+
+Steven Rhodes (01:03:03.437)
+Yes, that's still the role for human beings.
+
+Matthew Brown (01:03:20.556)
+I think more than I was expecting, you talked a lot about incentives, know, follow the money, see who benefits, right, who benefits, but also who guards us. So to the regulatory point, who guards us and who guards the guardians, all that sort of good thinking around that. And I think, you know, my thing, which I am starting to think more about is the role of ego. So anything we're engaging with, we understand incentives, if we understand whose ego is at stake here, we understand the competence
+
+Steven Rhodes (01:03:37.567)
+thing which I started to think.
+
+Steven Rhodes (01:03:44.527)
+We the services, we understand the of the regulator in
+
+Matthew Brown (01:03:50.432)
+of the regulator, particularly in situations such as you talked about in wholesale financial services where there's a real mismatch in the power balance between giant American investment banks and the poor little regulator in his two suit lifestyle going and trying to dig these people out.
+
+So I think that's been really useful. I think on behalf of all the viewers and listeners, I'd like to thank you for taking the time today. It's gone off in directions maybe we didn't expect, but it's been, for me at least, a really valuable conversation. So thank you.
+
+Steven Rhodes (01:04:27.385)
+No, well, likewise Matthew, great questions. Thank you for trying to keep me on my toes and at least reasonably focused.
+
+Matthew Brown (01:04:35.054)
+You are the most focusable barrister I've ever met and talk about damning with faint praise. Just very quickly before we go, if anyone wants to get in touch with you, what's the best way for people to get in touch with you or would you rather they didn't?
+
+Steven Rhodes (01:04:43.311)
+Yeah.
+
+Steven Rhodes (01:04:50.401)
+No, I'm for people to get in touch with me. Probably, mean, my personal email address is probably the best one, which is, let me see, I should have flashed it up here already. Steven with a V as you can see, Mark with a C, and then Rhodes, R-H-O-D-E-S at protonmail.com. But even better than that, Steven Mark Rhodes,
+
+Matthew Brown (01:05:16.014)
+I'll put that in the comments as well.
+
+Steven Rhodes (01:05:20.079)
+at get me on LinkedIn is probably the best way to find me and I do chat on LinkedIn. It is the answer to everything in fact we might yeah might just say LinkedIn is the best way to get hold of me and I'm the only Stephen Mark Rhodes as far as I can see on LinkedIn Mark with a C. In the days of telephone centers I spent a lot of time explaining to people how my name was spelled.
+
+Matthew Brown (01:05:24.012)
+LinkedIn is the answer to everything. Fantastic.
+
+Matthew Brown (01:05:43.31)
+Well, from the one and only Stephen Rhodes and one of many Matthew Browns, thanks everyone for taking the time to listen in today. Stephen, thank you and I hope we can catch up soon.
+
+Steven Rhodes (01:05:59.61)
+Hope so. Speak to you soon.
+

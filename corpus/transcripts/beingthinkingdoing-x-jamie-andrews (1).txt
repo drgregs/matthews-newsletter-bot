@@ -1,0 +1,763 @@
+Matthew Brown (00:00.317)
+to what I want you to say. I've started recording, we're not actually, this is all edited out. I wanted to hit record because one of my previous guests, I got into the chat and he started, about 20 minutes in I realised I hadn't hit record. And it was really good. And you know what these things are like, second time through, just wasn't as good. So let me turn off my heater. So just a quick beep.
+
+Jamie Andrews (00:03.416)
+So.
+
+Jamie Andrews (00:12.236)
+Realise you haven't recorded any of it.
+
+Matthew Brown (00:26.587)
+So have you got, how are you doing for time? Are you okay until, it's not gonna be until 12, but are you okay until 12? Okay, brilliant. So just to.
+
+Jamie Andrews (00:31.662)
+I am a K-12 if we need it,
+
+I'd like to, is there anywhere I can turn off my own face? I hate seeing my own face because I feel like it's not natural. In the world, we do not go around talking to people with a mirror right there, do we? But when we're online, we see ourselves all the time. But most humans that have ever lived have never even seen their own image. Did you know that?
+
+Matthew Brown (00:54.109)
+Yes
+
+Yes, yeah, I mean apart from in an occasional pool of still water, which may not have been that common back in the day. Yeah, it's true before, wasn't it sort of Roman times someone invented mirroring, silver mirroring, but before then no one.
+
+Jamie Andrews (00:59.096)
+Say.
+
+Jamie Andrews (01:02.85)
+Well, yes.
+
+Jamie Andrews (01:11.542)
+Yes, but the original mirrors weren't very good and then Venice had a monopoly on the good ones. Apparently. Anyway. Yeah, but can I hide? Can I hide myself? That's the question. It doesn't look like I can easily, so I'll have to just deal with it.
+
+Matthew Brown (01:19.389)
+Maybe this is subject for podcast. So I think the answer is, don't know if you can... Yeah, so there should be an option.
+
+Jamie Andrews (01:33.88)
+Hi, Selfview.
+
+Matthew Brown (01:36.221)
+but I think this means you won't be recorded backstage. I think you're just gonna have to... Here's the problem. So what people tend to do is they talk to their own image when they're talking as I'm now. I should really be talking to your image, which is what I'm doing now. Even better, I should be talking to the camera, but it's almost impossible to do for whatever reason. No one can do it. So we will just do what we can. So, quick.
+
+Jamie Andrews (01:38.017)
+No, think it's just...
+
+Jamie Andrews (01:49.302)
+Or talk to the camera even better.
+
+Yeah.
+
+Yeah, anyway.
+
+Matthew Brown (02:00.219)
+Quick reminder of how it's going to work. We're going to record. I'd be really looking forward to this day because I think it's going to be interesting. I hope. So I think you are my sixth or seventh guest and it's always more interesting. So far it's been more interesting for both parties than they expected it's going to be. So I hope that's the case today. Just to sort of remind you really quickly on how it works. First thing to say is nothing goes out.
+
+until you've reviewed the whole thing and said, yeah, I'm fine with that. anything, I'm not gonna debate or discuss, anything you say that needs to come out, it will come out until you're happy with the final thing. No.
+
+No one else has edited, but you never know. So we're going to record today. I will then just me with Greg to camera, record an intro based on what we talked about today. And that'll be sort of glued on the front for about a minute. So I've started hay fever. I'm going to be sniffling through this. It is my problem. So, so the intro be glued on the front, nothing controversial. So anything.
+
+Jamie Andrews (03:00.727)
+No worries. I mean, it's your problem.
+
+Matthew Brown (03:12.111)
+In retrospect, looking through it, say, that needs to come out. We'll come out. As we go through today, anything where after the discussion has taken place, you think that needs to come out, just say, Matthew, can we take that out? It'll come out. Anything where either you or more likely I stumble. We can just redo it. I will ask the question again and we'll go through it again. So that's basically it. that going to work for you? Is that okay? Is that all good?
+
+Jamie Andrews (03:36.161)
+Yeah, that all sounds great.
+
+Matthew Brown (03:38.007)
+Okay, so what we're to do is we have to pretend the intro's happened. I will then just start the thing with, Jamie, welcome to the show. Then I thought we'd do a little bit, I'm going to do one second on the format, then talk about how we met. I think that's kind of interesting. We originally weren't going to talk about it, but I would like to talk about Life I See, Loco 2, and then lead into what you're doing now. Would that be okay with you in terms of a?
+
+Jamie Andrews (04:05.045)
+Yeah, yeah. How can I be brutally honest about everything? Because there's some quite hilarious things that happened in that light. was, yeah, anyway, let's not get into it too early. But yeah.
+
+Matthew Brown (04:08.571)
+Yeah, well I think, so what's the point in doing it if you're not...
+
+Well, so let's maybe not get into personalities, but I think I'm probably 99 % aligned with you, Jamie. But yeah, okay, that would be good. Let's do some music anecdotes. I think everyone involved is still alive. I'm not sure, Steve Dora, I'm not sure. Philip Johnson, I think is still with us.
+
+Jamie Andrews (04:24.757)
+Yeah, couple of amusing anecdotes I can remember.
+
+Jamie Andrews (04:37.653)
+If he is still alive, think that's quite amazing, really, considering how much he's smug.
+
+Matthew Brown (04:44.461)
+Yeah, I think it's I think it's definitely the last time I was in an office where someone was actually smoking inside was then It was was completely illegal and if he didn't give a shit so We'll so talk about
+
+Jamie Andrews (04:47.063)
+Seriously.
+
+Jamie Andrews (04:51.659)
+Yeah. Well, it was illegal, but he was doing it anyway. Yeah.
+
+Matthew Brown (05:03.773)
+life I see and that sort of stuff. Talk about loco to lead into what you're doing now. And, you know, let's spend a couple of minutes on that. I mean, I think it's all really interesting is the point. If it was just, I'm developing software. I mean, who cares, right? But I think the stuff you're doing is generally of interest. Then we're going into the being, thinking, doing sections. Is that OK as a format? OK.
+
+Jamie Andrews (05:21.867)
+Yeah, sounds good. I think your main challenge will be stopping me going off on one because I've had a cup of coffee and I'll probably talk about things for longer than makes sense in terms of finishing at 12. So feel free to rush me along.
+
+Matthew Brown (05:36.793)
+Okay, so if I'm going, if I'm nodding, that means Jamie, shut up. Get on with it or get off it altogether. So, right, so let's get into it. Hi Jamie, welcome to the show. Great to have you on board today.
+
+Jamie Andrews (05:40.833)
+Get on with it.
+
+Jamie Andrews (05:54.669)
+Thank you, Matthew. Lovely to see you. Thanks for having me.
+
+Matthew Brown (05:57.873)
+So just a quick reminder about the format for today. We're to be talking about the Being, Thinking, Doing podcast, right? So we're going to talk about being, what's in your heart, what are your values, what drives you. We're to be talking about thinking, thinking models, effective decision making, and we're going to be talking about doing, so how you achieve impact in the world. So those are the three sections. But before we do that, I thought it might be interesting just to talk for a minute about
+
+how we met and I checked the date before this podcast. Do you know what year you and I first met?
+
+Jamie Andrews (06:32.826)
+yeah.
+
+I'm going to go with 2005.
+
+Matthew Brown (06:39.261)
+think it was 2004, maybe 2004, 2005. So 20 something years ago, we both worked for a low carbon technology incubator based in Sheffield called Life IC, sort of odd name, I think it was Life Innovation Center. But looking at putting together capital, emerging technologies and quality people running it through a process. And I was the investment.
+
+Jamie Andrews (06:40.907)
+Was it? Yeah, okay.
+
+Jamie Andrews (07:05.899)
+Yeah, or to remind you though, I actually worked for International Innovation Services and Life IC was one of their projects and you were doing Life IC and I was supposed to be doing Life IC and then I got sucked into International Innovation Services way more than I had anticipated. So yeah.
+
+Matthew Brown (07:12.058)
+Okay.
+
+Matthew Brown (07:25.329)
+I'm sensing a degree of bitterness there.
+
+Jamie Andrews (07:28.141)
+It was a very, I wouldn't say bitterness, but there was some very challenging things happened right at the beginning of that employment, as you probably recall, with one of our colleagues, sadly, taking his own life. And that impacted my own professional life because I ended up basically dealing with the fallout of that and helping the tiny organization to try and recover from that in terms of the professional implications of that.
+
+incident. And that's why I got dragged into other parts of the business that I hadn't anticipated being dragged into. And that meant I worked less with you than I would have done. But it was an amazing baptism of fire in the sense that I learned a huge amount because of the need to do that so quickly. So I look back on it thinking I was too young to be working that hard, because I've literally only just graduated from university. If you remember, was at university in Sheffield. And that's why I had to
+
+Matthew Brown (08:24.901)
+Yeah.
+
+Jamie Andrews (08:27.735)
+got job in Sheffield to carry on living with my friends who were all still living a student lifestyle and I was thrown into what was ended up being quite a stressful situation quite quickly but I learned a huge amount very quickly and I think that ultimately set me up for my career that I've had since.
+
+Matthew Brown (08:47.153)
+Yeah, so I think in the the being section, I think being interesting to talk about that, because it really was a, you said baptism of fire. It felt like a constantly hot working environment. But before we go on to that, do think anything we did made any difference then? So we looked at lots of companies, lots of technologies. We got things going. Do think we made any difference?
+
+Jamie Andrews (09:08.877)
+I think it's very hard to say because the nature of the organization was supporting entrepreneurs who were trying to commercialize technology, renewable energy technology. And obviously being that long ago, there weren't that many commercialized renewable energy technologies. So it's very exciting what we working on. Having subsequently been an entrepreneur myself, I don't know how far a consultancy really
+
+made any kind of tangible difference to the ultimate success of the ventures that we were dealing with, because there's so many things up against an entrepreneur and so many challenges that they need to overcome. An external consultancy can only help so much. But I do think that the framework and the the methodologies that I learned back then, I still remember, you know, the kind of processes and how to deal with each part of
+
+Matthew Brown (10:04.541)
+Yeah.
+
+Jamie Andrews (10:07.693)
+developing technology, protecting the intellectual property, working out how to scale it up and the relationship with academic output. There's a lot of really interesting stuff that I learned and I think I hope that we made a difference to some of those entrepreneurs. But if I'm completely honest, I can't think of one specific success story that came out of it that I can remember us working with. I don't know if you can.
+
+Matthew Brown (10:34.289)
+I'd have to look into it. I think maybe, so maybe in terms of directly successful ventures that we backed that went on to thrive and have an impact, maybe none. But I think there may be some from the sort of halo effect of teaching entrepreneurs, they teach people, go on to other things. So maybe, I don't know. But.
+
+Maybe what we could talk about is Loco 2. So just full disclosure upfront, is Jamie's next venture. And I helped with financial business planning early on. I went on to invest in the business, which was successful, actually, by any standard, you'd have to say successful. Could you talk a little bit about what was the genesis of Loco 2? What was the of light bulb moment where you thought, I'm going to do this?
+
+Jamie Andrews (11:21.373)
+Sure. we met in 2004, as you've just clarified. And I think in 2006, so I've been in that job for a couple of years, Kate, my sister, was at university in Sussex. And she literally had a dream where she dreamt up the idea of a low carbon travel company. And she...
+
+thought, wow, this is a great idea I've just had a dream about, and decided to enter a competition at the University of Sussex, like an innovation competition. I think it was called Mad Ideas, if I recall. And as soon as she told me about it, I was really excited because I thought it was a fantastic idea. And I wanted to support her. And she came second, I think, in that competition and won a little bit of seed money to develop the idea further. And she carried on doing that.
+
+And a lot of the stuff I learned at Life IC and International Innovation Services, IIS at the time, in Sheffield, through that role, the things that I was learning about in the context of supporting entrepreneurs, I realized could be applied to me as an entrepreneur and to Kate as an entrepreneur. And so I tried to use that learning to inform the initial business planning activity that Kate was doing. And
+
+She, yeah, as I said, she came second in that competition. She started developing the idea. But when she graduated from university, she decided that she would rather go and have a gap year and actually do some of the low carbon travel that had instigated the dream rather than sit in a dark room building a business for two years straight after university. So she decided to go off and she had this incredible epic adventure going around the world without flying. So she got a cargo ship across the Atlantic.
+
+And then she hitched on a yacht across the Pacific, spent some time in some Pacific islands and eventually got to Australia until she was away for two years in total. And in that time, I basically took on the mantle of Loco2 and I said, well, this is such a fantastic idea. It would be a real shame if it just sat there doing nothing whilst you're away. So I basically agreed with Kate, if I'm going to put a load of time in, then I can have a decent chunk of the business.
+
+Jamie Andrews (13:47.726)
+And I think it was during that period that I then came back to you and asked for your help in doing the early business planning coming up. I remember the financial model that you helped me develop fondly. I love a financial model. And that model then actually, you know, it's, it's, it went all the way through. So that was probably 2006, 2007, you helped me develop that. We were still using it when we sold the business in 2017, albeit it had evolved a lot. But yes, that's the story of.
+
+Matthew Brown (14:02.769)
+Me too.
+
+Jamie Andrews (14:17.441)
+how I started legatee with Kate. And then when she came back from her traveling, she actually realized that it was a goer and the rest is history, so they say.
+
+Matthew Brown (14:31.261)
+That's literally came to her in a dream. Lots of things come to me in dreams. Nothing ever constructive. think I dreamt last night I joined the army. It was something of a nightmare. There's an awful lot of running around. Anyway, we're getting off the topic now. So I will not do it, not at my age anyway. So loco to rough 10ish years for conception to your exit from the business.
+
+Jamie Andrews (14:33.985)
+Yes.
+
+Jamie Andrews (14:43.405)
+Wow. Don't go and do that.
+
+Jamie Andrews (14:57.121)
+Yes, about a decade.
+
+Matthew Brown (15:00.261)
+You probably had a bit of time sitting around thinking and recovering because it was bloody hard. was absolutely relentless. And I think we'll talk a little bit in a minute on some of the mental habits maybe you developed for dealing with stress during that time. But what are you working on now? So could you just give us a flavour because it's interesting.
+
+Jamie Andrews (15:09.452)
+Yes, it was.
+
+Jamie Andrews (15:23.317)
+Sure. Yeah, I mean, we we skipped a few things that I did between when we were working together and me going full time on Lego 2 because it wasn't straightforward to, know, couldn't earn money until it was a viable thing. And we had raised enough investment to pay me a salary. That took many, well, it took about, I think I started getting paid a salary around 2010. So there's about a three year period where I had
+
+other work where I was working for a digital agency called Torchbox and working on something called the Carbon Account, was prototyping carbon accounting, personal carbon footprinting software, and also working for an organization called AME, which stood for the Avoiding Mass Extinctions Engine, which was also doing carbon footprinting software, and they were backed by American venture capitalists. So I had done other things before jumping in.
+
+to Loco too and spending that decade building it and then eventually selling it. And like you say, I definitely had a period of reflection and just giving myself a break for a while, doing a lot of Sudokus, going on a cycling trip down the West coast of France, becoming a father, moving to mid Wales. But in the meantime, in the midst of all that,
+
+I also had an idea for what I consider to be a rebound startup, which has subsequently emerged into something I'm quite proud of. And that is now called Squaddle. And it's a tool for organizing group sports via WhatsApp. And we've been building that with a sort of long history, which I don't think it makes sense to go into unless I'm happy to, but it's a large chunk of the podcast on relatively boring stuff.
+
+Fair to say it had a fairly messy start. But yeah, it's now growing strongly and I'm now developing quite a lot of the software myself with the help of AI. Although we do have a developer who's in Armenia and we have about 16,000 users now. And we're just about to reach the commercial launch phase where we begin charging our users.
+
+Jamie Andrews (17:44.27)
+the service as opposed to them using it for free whilst it's in beta, which has been the case since we launched it in approximately 2021. So that's been, as I say, a fairly big chunk of my life, but definitely nothing like the stress and commitment required to start Loco2. And a lot of the lessons I've learned from Loco2, I've obviously fed into how I've gone about building Scodel. And that's a label me to do it in a way that's
+
+Yeah, quite different in terms of work-life balance, which is important for me now that I'm a parent. I also have another job which is based here in Wales and funded by the Welsh government. And that's called Trudany, which in Welsh means our electricity. And it's a network of electric car sharing clubs. So there's an app. You download the app. You book a car. You unlock the car with the app.
+
+drive it wherever you want, you come back and it's designed to be affordable, convenient and help people to avoid getting a second car or ideally getting a car at all when they're living in Wales. And it's an interesting project. It's something that I'm quite passionate about having not actually owned a car myself until I actually moved here to Wales and I bought an electric car. But it has its challenges as well because Wales is a very rural place.
+
+car sharing typically works well in urban centers. So it's an experiment to some extent. But yeah, it's really interesting. So yeah, those are the two things keeping me busy as well as a very in-depth, long renovation project at the listed building where I have stupidly decided to live because I feel like the building work will never end.
+
+Matthew Brown (19:36.597)
+Yes, it's question of who's going to end first, the building work or you. I share your pain in that. embarked something similar a couple of years ago. And it's a great romantic ideal that comes to you in a dream or in your sister's dream or something where you go, I need to do this. But actually the pain required to get there, you have to ask. It will end, Jamie, is the only message I can send you.
+
+Jamie Andrews (19:41.389)
+Yeah.
+
+Jamie Andrews (19:56.706)
+Yes, and we do have 21 solar panels and two air source heat pump units and a lot of insulation and a nice battery and lots of renewable energy. there's interesting outputs. It's not just about fixing all the damp.
+
+Matthew Brown (20:17.149)
+Yeah, interesting. Well, that's actually quite a neat segue into the main bit of it. The first thing I wanted to talk about was the being section of what we're going to focus on today. And I just wondered if we could talk about, there's two things really that you've touched upon today. The baptism of fire that you had at Life I see, was, you were what, 22 or something like you were, first 21, 22, right? So.
+
+Jamie Andrews (20:41.773)
+21.
+
+Just 21 when I started, yeah.
+
+Matthew Brown (20:46.609)
+first job out of university, you're in this thing, it's unbelievably intense. I'd be interested to explore what you learned from that that you use later and sort of part two of the same question really is you having spent 10 years building, scaling and selling a business, you've referred to what you learned from that for the current businesses. Could you just talk a little bit about what falls into those buckets?
+
+Jamie Andrews (21:13.879)
+So I think there's one distinct memory I have from those life IC days. And it's about there was a conference, I can't remember where it was somewhere in Sheffield, organized by, well, probably partly by you. And I was kind of in a relatively junior role. So I was able to just watch the conference. And there was a woman called Suzanne something, I can't remember her name, her surname, but
+
+she basically gave a presentation all about the emotional resilience that entrepreneurs need to have in order to succeed. And she didn't mince her words. And it was very clear that if you want to embark on building a business and you want it to be your own thing and you're your own boss, that is not an easy path to choose. so when I then did choose that path myself,
+
+I remember often referring back to that and thinking this was not going to be easy. And in the more difficult moments, I just think, yes, you signed up for this. You have to crack on and you have to have the stamina and the perseverance and the dedication not to give up even when it gets really, really hard. And that kind of very specific memory has
+
+come back to me many, times ever since. And yeah, I guess it helps a lot. The fact that Loco2 had substantial support from our family in terms of the finance of it. And I think I want to acknowledge that even though I had to put in a huge amount of hard work and a huge amount of stress I had to put up with, it still would never have been possible without the financial support received from
+
+my family and from perhaps optimist, naively optimistic people like you who backed me in the early days. yeah, even with all of the emotional resilience required, you still also need money, to be honest. And getting that money, I think, is one of the things that I sort of reflect on and think, you if I was trying to give advice to somebody else trying to
+
+Matthew Brown (23:32.411)
+Yeah.
+
+Jamie Andrews (23:42.208)
+undertake a similar decision, how you actually get through those tough times at the beginning, both emotionally and financially, is not a straightforward question to answer. And, you know, I wouldn't necessarily recommend it to anyone because it's, you know, I'd say that the stress levels have definitely been, you know, high enough to have physical implications many times during during my journey.
+
+Matthew Brown (24:00.114)
+Yeah.
+
+Jamie Andrews (24:10.837)
+So it's not something to be taken lightly. But I have developed mechanisms that allow me to thrive now. But I would say it's really into my late 30s and early 40s, is when I fully understood myself enough to work out what I needed to be able to be productive and happy. Because I could do either or, but doing both at the same time is not straightforward.
+
+Matthew Brown (24:35.933)
+Right. That's that's that is the challenge, right? It's managing that trade. I'd be interested to come back to that before we go there. Just a quick question. Do you think it's easier now? So I had my starter, I had my own startup in 99, which went up very steeply. Didn't sell it. It folded and it cost a fortune to develop the technology. I it's unbelievable. I think we had to rate least about a million quid in a year just developing technology.
+
+But nowadays, it's a fraction of that. just wondered if you thought it was easier nowadays to get to the point where you know it's working or conversely, you know it's going to fail really quickly without spending a lot of money. Do you think that's the case now compared with 25 years ago?
+
+Jamie Andrews (25:19.309)
+I definitely think developing technology has got cheaper and loads of the things that we dealt with at the beginning of Loco 2, you now just don't have to deal with. So if you're thinking about e-commerce, for example, when we started Loco 2 and we were working on how to accept online payments in 2010, 2011, that was a huge task and it involved talking to various
+
+with merchant banks and understanding a lot of stuff that was very opaque. And now there's a single or there's a couple of providers that you can just integrate with and you don't have to talk to any banks and it's very clear how to do it. So stuff like that, it's become much, much cheaper to develop the technology.
+
+The question you're asking, I suppose, is how far can you validate a product quickly enough that you can determine whether there's the right product market fit early on? So you develop an MVP, minimum viable product, you test your assumptions, and then you can say, right, this is going to work, this isn't going to work. So the theory of that, I think, yes, it should be easier to quickly make a judgment call.
+
+because of how cheap it is to develop a prototype compared to how expensive it used to be. But I also think that lots of the conventional wisdom around developing products and testing them in that way can kind of oversimplify the process. And a lot of the time, the product that you're developing isn't so tangible that you can define it and then just say, yes, no, is this going to work?
+
+You you learn things that don't work, so you tweak it, you change the product you're building, and then you're testing a different assumption. So a lot of the time it's how much patience do you have to iterate through the failures such that you get to the successes? Because I think a lot of the time people will want there to be this kind of simple answer, but actually half the time I think the challenge is spending as little as possible
+
+Jamie Andrews (27:39.979)
+in order to get to the next assumption. But it's an iterative ongoing process as opposed to one clear go no go decision.
+
+Matthew Brown (27:51.335)
+So do you think the assumption is from people who naively go into it that it's pretty linear, but actually it's recursive because you're going back, testing, changing, so course correction is something we talk a lot about within being thinking, doing, which is course correction. If you just set off and stick to the path.
+
+it's not going to work well. What you have to be is constantly reviewing what is my destination and how am I making progress there. Do you think that more accurately sums up for you the approach to effective entrepreneurial activity?
+
+Jamie Andrews (28:25.311)
+Yeah, so because I've worked mostly with technology, I am informed heavily by the frameworks that software engineers use to develop products. back when we started building Loco2 in the early 2000s or mid 2000s, there was the sort of crescendo of the agile mindset coming into software development. And so before that,
+
+methodology called waterfall. And waterfall basically says specify everything upfront, build a really complicated plan, make sure you checked everything, and then deliver the plan. And that was full of pitfalls, because by the time you actually got to the point where you've delivered the plan, so much has changed that the plan is redundant, but your framework doesn't account for that redundant.
+
+So agile and the more specific version of it that I like to use called Kanban, which is originally, you probably know Kanban well, I'm assuming. Yeah, so I'm a big fan of Kanban and I think that focusing on minimizing the number of concurrent tasks you're trying to achieve and making your goal as narrowly defined as possible.
+
+Matthew Brown (29:37.073)
+love Canberra.
+
+Jamie Andrews (29:53.11)
+so that those assumptions aren't going to be made redundant or that the assumptions you're testing are clear. I'm a big fan of that. And I take that approach to, I try to take that approach to all the work I do, not just when I'm developing technology. And it works best when you're developing technology, but I think it can be applied to any kind of work really, as long as you're committed to actually, you know, iterating through and having the time to work in those cycles.
+
+Matthew Brown (30:15.463)
+So just on.
+
+Matthew Brown (30:23.837)
+Maybe we'll talk about it in another session. I'm a big fan of, I use Kanban for work and personal life as well. In fact, I have on my wall here, which you can't see, a massive Kanban board, which just manages the whole thing. And I find it really effective. And we've run, at Being Thinking Doom, we've run sessions for teams that are completely outside of technology development. So I'm thinking I've got a pharmaceutical client that uses...
+
+maybe not Kanban as a physically manifested tool, but Kanban thinking, know, minimized backlog, you know, it's just a really useful core philosophy, whatever you're doing, I think. So maybe we'll come back to that a little bit later. So I'd be, that's interesting. I'd be interested in digging into this. This may be the last bit on the being section, but you made an interesting observation.
+
+minutes ago which is you can be productive, can manage your productivity or manage your well-being. I'm sorry I can't remember exactly how you put it.
+
+Jamie Andrews (31:17.869)
+I think I said you can either be productive or happy, but it's hard being both.
+
+Matthew Brown (31:22.469)
+Yeah, right. So I'd be inclined to agree with that. And yet that's the holy grail, right? What we're all trying to achieve. What have you found to be the useful personal habits or rituals or practices that have kept you happy enough when the pressure is high? What are the things that you've learned to do?
+
+Jamie Andrews (31:45.902)
+So I think there's very clear answers to that question. One of them is meditation. And I now do that every weekday morning for 10 minutes. And I've kind of been through, I've been doing that since probably 2009, 2010. And I've always done it with an app. So I've never been that capable of doing it on my own, although I probably could do that.
+
+now that I've been doing it for so long, I've always used an app and originally I used Headspace and now I use an app called Waking Up, which I find sort of better than Headspace because it allows me to have a daily practice without having to choose a particular theme, which is the issue with Headspace. So Waking Up has been a sort of absolute staple of my wellbeing now for the last five years or so. And just having that morning routine, I dropped my son off at school.
+
+And I come back and I do my meditation before I go into the office. And I find that that really helps set me up for the day and I can kind of take my temperature in terms of how busy my mind is. And I don't judge myself when it's busy, but I kind of acknowledge it. And it helps me to just be aware of how stressed I'm getting. Because when I don't do it, I will get very stressed, but I won't be aware that I'm stressed. And so
+
+That awareness and that ability to take a step back is absolutely invaluable. Another very important thing for my well-being and my overall productivity is exercise. So if I don't exercise at least twice a week, then I get ratty. And some of my best thinking is done in the afternoon after I've been for a run at lunchtime. I find that the...
+
+clarity of thought I can gain after exercise is unrivaled. So that's also very important for me. And yeah, think I've also I also use a tool called Reflect, which is a note taking tool. And it's quite sophisticated, but also very simple to use in the sense that there's a note taking system that you can use every day, but you can also create notes.
+
+Jamie Andrews (34:10.541)
+in whatever theme you, know, whatever subject you need to. And having started using that a couple of years ago, and with a number of different projects, so my two, my two jobs, Squaddle and Tridani, plus the building work, I do all of that organizing and anything else I need to do in my life within that tool. So it's a single tool. Obviously, I have lots of other tools I use for each individual project. But in terms of my own thinking, my own organizing of thoughts and
+
+intentionally planning what I'm intending to achieve in a day. That all happens within one note-taking tool. And that makes it much easier for me to kind of have multiple things going on at the same time without feeling overwhelmed.
+
+Matthew Brown (34:56.091)
+That so how interesting that so we haven't had this conversation before, but I think that quite close apart from the exercise bit that closely maps on to the way I do things. So I have you done much reading around stoicism? It sounds like you're quite a stoic.
+
+Jamie Andrews (35:11.147)
+I haven't much, I've listened to various bits and blobs, yeah, maybe I should get deeper into it.
+
+Matthew Brown (35:18.321)
+Well, mean, just as a thought, a lot of the things you're doing are stoic in essence anyway. So there's Ryan Holiday, who's a writer. He's got a fantastic YouTube thing. And he talks lot about, I think it's about building in daily rituals so you don't have to rely on your discipline to do it. So anyone I know who wakes up and goes, right, how should I start my day? And I see this in my coaching practice a lot. I know that it's not going to work, right? Let's improvise our way through each work.
+
+Obviously, not every day is the same, but people who design their morning tend to have quite a good day because your willpower won't get you through it. So I tend to, have between six and seven, I have a really, every single day of the week, I get up at six and I do the same things I make coffee for the wife. I walk the dogs, I have breakfast, I avoid social media, all these, it's ching ching ching ching, and I don't even have to think about it anymore. It's so automated.
+
+But sometimes I'll be at nine o'clock and I'll feel today is just awful. Why is that? well, it's because I had to give someone a lift somewhere at 530. And it's the absence of the ritual which leads to the disaster that ensues. And I think it's such a good shortcut because this sounds automated for you. You don't have to think about much of this stuff by the sound of it. And...
+
+Jamie Andrews (36:38.988)
+Yeah.
+
+Matthew Brown (36:41.437)
+Interesting again, just reflecting on reflect your app. So within Stoicism Seneca says hold each day up for review. So you do a little bit of journaling at the beginning of the day. And this is going back to 3000 years, right? Do a little bit of journaling at the beginning of the day. What are my thoughts? What do I want to achieve today? Then at the end of the day, hold it up for review.
+
+And for me, this is about building yourself as a learning person. If we constantly repeat the same mistakes, we're just not going to make any progress, but you can become a learning person. And if you copy and paste these behaviors onto a team, you can become a learning team, which is what I aim to build with my training program. So really interesting. So anyway, my top tip.
+
+is Stoicism has it all, it's all in there, right? It's all been pre-thought up. So just a quick final thing on this. Europe, how old's your son?
+
+Jamie Andrews (37:31.159)
+Hmm. I should look into that.
+
+Jamie Andrews (37:44.701)
+is nearly about six and a half going on seven.
+
+Matthew Brown (37:47.739)
+Okay, so since you mentioned one of the things you did in your time before you became a parent, I just wondered if you had any thoughts about how you are transmitting or how you intend to transmit stuff you've learned into being a brilliant parent.
+
+Jamie Andrews (38:06.347)
+That's great. That's a nice question. Well, I guess if I'm honest, my my first reaction to your question was I go on my phone too much and I'm modeling bad behavior on my phone, which I think is even though I'm now essentially off social media, with the exception of Reddit, I still think I am too quick to be on my phone in front of him. So there's some negative things, but
+
+I've already, I think, successfully instilled the idea of grounding yourself, coming back to your breath, and that being an effective tool for concentration and acknowledging and understanding when you're getting distracted by something, which I think is a really important tool in today's world because we're also distracted so often. And yeah, I mean, it's...
+
+her parents evening the day before yesterday. And we have a bit of a situation this year where at quite a young age, I hope you haven't got any children listening because he's realized Father Christmas isn't real. And that was obviously a big, a big shock to all of us that it happened so soon. But he's also as part of that realization has begun rejecting some of the things at school.
+
+Matthew Brown (39:25.702)
+Yeah.
+
+Jamie Andrews (39:33.782)
+about Christianity, and he's declared himself a Buddhist. So when they do the prayers at school, because they do praying and it's bit ambiguous whether it's officially a Christian school or not, but they do pray, but he does the Buddhist, you know, that when they all pray. I think he's
+
+Matthew Brown (39:55.388)
+Yeah. Yeah, I don't know what it's called, but yeah.
+
+Jamie Andrews (39:59.086)
+He's not picked out, obviously I'm not a Buddhist, but he's picked up the fact that I meditate and he's heard about what Buddhism is and he's decided that it's a good idea to meditate rather than pray to a Christian God. So I don't know if that's answered your question, but I feel like I feel very proud of him and he's got, I think he's got a lot of the tools already that he's going to hopefully utilize in the remainder of his life.
+
+Matthew Brown (40:16.445)
+You
+
+Matthew Brown (40:25.309)
+Well, so my first observation is I think you should be very proud. My second observation is maybe I need to get him on the podcast. But do the junior version. Being, thinking, doing for juniors. So, but just going back to one of the things you said, obviously the big thing is the whole screen thing, social media. And, know, my I'm kind of extremist on this that so my children span from 32 to 19. So the top end, they're fine.
+
+Jamie Andrews (40:31.181)
+Thanks.
+
+Jamie Andrews (40:42.701)
+Hmm.
+
+Matthew Brown (40:55.163)
+Bottom end, not fine in various different ways. Any any kid that's been a teenager in the last 10 or 15 years has had this. And, you know, I my view you may disagree is, you know, we've done an extraordinary experiment on our children, which is let's just give you all this stuff without really thinking about long term or second order effects. Let's train a generation not to be able to concentrate for more than, I don't know, 45 seconds and see what happens. And.
+
+You know, my perspective is I don't know what the future challenges of the world will be, but the solutions lie in being able to concentrate for a long time. Think deeply, think. Retain critical. Exactly. And all of these things are disappearing. I, you I wondered if you have strategies in place because you're fine now. Childhoods five, six, seven, you're fine. When they get to 10, 11.
+
+Jamie Andrews (41:35.275)
+Yeah, and still retain critical thinking. This is the thing I'm terrified about. Yeah.
+
+Jamie Andrews (41:52.588)
+Mm.
+
+Matthew Brown (41:53.413)
+The pressure mounts.
+
+Jamie Andrews (41:55.022)
+Well, I'm hoping that we'll have a better sort of landscape by then, because, you know, Australia is prototyping the social media ban for teens. And I feel like that needs to happen here as well. I'm a big fan of an organization called the Center for Humane Technology. You may have come across them. They've got a podcast called Your Undivided Attention. And they did the film The Social Dilemma. So they're a big campaigning organization on this stuff.
+
+Matthew Brown (41:59.773)
+Yeah.
+
+Matthew Brown (42:22.663)
+Yes. Yeah.
+
+Jamie Andrews (42:23.949)
+engaged with their content quite a lot. yeah, I think it's terrifying how, you know, I've got friends with kids who are sort of 910, and they're already chatting to AI on an ongoing basis, essentially. And I think there's, too early to say, but my, my, my gut feel, having read the evidence that's come out so far is that if we allow our kids to
+
+interact with technology too soon, then they won't develop those critical thinking skills, because they'll just think that's what computers do. And when we've done that, if we can effectively instill those skills by restricting access to technology until their brains are fully developed, then the tool becomes incredibly useful, because you understand how to use it to augment your own capacity. But my fear is that without the right
+
+regulatory approach, it's going to be very difficult for anybody to do that. And, you know, I'm thinking about having to build coalitions of parents where all of our friends and our son's friends are having the same approach and that all of our all the parents are kind of in it together because it's when one one kid gets to the smartphone when they're 12, then all the others feel like they deserve one too.
+
+Matthew Brown (43:49.533)
+I hadn't really thought about that, but you're absolutely right. The dynamic is one gets them then two. And then when you're the half of the friend group that doesn't have, it's a tidal wave. You just can't hold back against it. So you've mentioned some resources for this. just for listeners, other people have written interestingly about this. Jonathan Haight has written about it. I don't know if you come across him, but he's really interesting. And Cal Newport as well.
+
+Jamie Andrews (44:11.723)
+Yeah, yes, I have. Well, he's yeah. So Jonathan Haidt has led the campaign really, hasn't he? And I forgot the name of his book, but that that one is certainly the kind of Bible, I guess. Yeah, I think he's just I think there's another one that's just come out as well. And so who was the other person? Cal Newport.
+
+Matthew Brown (44:28.221)
+the anxious generation. can't remember what it's called.
+
+Matthew Brown (44:35.911)
+Cal Newport, he's done a great, again, for anyone in the audience, he's done a great TED Talk. It's available on YouTube, so why never had a social media account? he just, it's about eight minutes long, and he a great job of debunking.
+
+Jamie Andrews (44:46.093)
+Hmm.
+
+Matthew Brown (44:50.215)
+why people say they need a smartphone and social media. It's just rubbish. of it's at all true. So let's maybe you and I, it's too late for me, but not too late for you, Jenny, be brilliant parents by holding the line. And I like the idea of a coalition of the willing amongst the friend group, just to say that not necessary and it's terrible. So anyway, moving along, we talked a little bit about thinking and...
+
+Jamie Andrews (45:07.405)
+Hmm.
+
+Matthew Brown (45:16.741)
+Second section I'm going to talk about is your thinking, your approach to thinking, decision making, mental models, that sort of stuff. And I think I'd be interested in maybe going back to some of the stuff. I know that you're not purely an energy guy, but you think a lot about environmental matters, energy related matters. And...
+
+We've had maybe 20, 20, maybe 30 years of a desire to move to a lower carbon economy. Technologies have emerged. Nothing seems to have really cracked it. I just wondered whether you thought that the...
+
+embedded nature of some of the legacy energy systems, particularly around where our towns are, where our roads are, transport infrastructure needed to link those, where we generate our electricity, where it's consumed, whether the solution to this fixed and seemingly intractable problem is beyond our reach, or whether you think there's any hope. How do you view the macro problem?
+
+Jamie Andrews (46:25.323)
+big question. Yeah.
+
+Matthew Brown (46:27.109)
+Yeah, I just wondered if you had, so the question is really do you have any hope?
+
+Jamie Andrews (46:30.945)
+Do I have any hope? I always have hope, yes. I kind of I'm a naturally optimistic person. And I definitely reject the cynicism that I see around me when it comes to giving up essentially about the climate crisis, although I can see why it's very easy for people to feel like everything is lost. And I think my own
+
+feelings about this have evolved over the years, where in the early 2000s, mid 2000s and on until the 2010s, I was very focused on kind of personal carbon footprints and how to think about what a sustainable lifestyle looks like. And I still I still do think about that to some extent. And I feel like I make choices within my own life, which are consistent with that outlet that I
+
+developed over my early adult life. But I also feel like the promises of technology change are greater than I had hoped for when I was in my 20s. So the development of electric vehicles, the development of battery technology, the insane cost reduction in solar.
+
+particularly, but also wind, has kind of unleashed a new potential for an electrified economy, which I think I get quite excited about and that perhaps feels less necessary to deliver via regulation and more through pure economic forces because of the costs and the kind of disruptive nature of those.
+
+technologies as they're deployed at low cost. So yeah, it's a mixed bag. I think that we've obviously got a very long way to go. And obviously the war in Iran and the impact on oil and gas prices makes us hyper aware that we're still heavily dependent on fossil fuels and that they underpin our energy system, despite the massive increase in renewables.
+
+Jamie Andrews (48:57.185)
+And I think that we need to make changes to the energy system so that we can better benefit from the lower cost of those renewables. And it's mad that everything's tied to the price of gas still in that context. And I think the UK has quite specific problems with its energy markets. And I wouldn't say I'm qualified to try and present solutions, but we definitely need to keep looking at how we roll out.
+
+new technologies. you know, living in Wales, I'm also very aware that the national grid infrastructure is lacking here. And, you know, there's really difficult decisions to make. So there's huge potential for onshore wind to power a lot of South Wales where all the people live, electricity demand. But there is quite a lot of resistance from people saying we don't want to build massive pylons through this beautiful landscape.
+
+And you can kind of see both sides of that. But I think we do have to make tough decisions about invest, you know, really committing to investing in the right energy infrastructure for the future. And I hope that we collectively have the courage to do that, despite the fact that there are there will be resistance. So, yeah, I'm hopeful I have to confess as well. I don't like the net zero framing.
+
+because it implies that you can kind of offset your way out of everything. We need to continue to reduce carbon emissions and that's obviously crucial, but I don't think we should pretend that we're ever going to get to zero or even, know, whatever way you choose to do that to reduce your emissions, we'll get them as low as possible. But I think it's sort of naive to the point of misleading to say that we can ever get to net zero.
+
+We can reduce things as much as possible, but we're never going to get to zero. And I think we need to move on from that framing so that we can all have a more realistic conversation about what the future looks
+
+Matthew Brown (51:07.613)
+So there's maybe a couple of things I just wanted to draw out from that. So first of all, you talked about the difference between government mandated you have to do this and the lowering costs of alternative technologies, which means we don't.
+
+As costs come down, we don't need a bossy government telling us how to behave because actually the economic incentive for using the cheaper thing is already there. But also, I mean, just as a sort of parallel question to that, a lot of the stuff you've done, and it's on a different scale, right, it's about making the right behavior, however you define that, easier. So about reducing friction. So certainly true with Squaddle, certainly true with LOCO too. I just wondered if you thought we're maybe missing a trick.
+
+just by making this, accessing the right thing not only the cheapest choice but by far the easiest choice. You see this in technology all the time when it's easy to do something, people are on it in a second. Do you think at a sort of country energy system level there's something we could be doing there?
+
+Jamie Andrews (52:16.333)
+I'm not sure whether or not the individual behavior, I mean, yeah.
+
+I'm trying to think of a good way to answer that question because it's quite a hard question.
+
+What I'm doing with Tridani and the way that we're trying to make it easier to access shared transport infrastructure to make that as convenient as possible and to make that as frictionless as possible. And similarly with Loco too, to make it easy to book alternatives to flying by having an app that links together all the different train booking systems. Those two challenges, yes, there's definitely a kind of behavioral change barrier that we're trying to remove through better use of technology.
+
+And I definitely feel that, yeah, I have personal investment and personal interest in trying to solve problems in that way. The other way of looking at it, however, is unless there's a problem to solve, it's very difficult to actually decide what your course of action needs to be. And so I work best when I've experienced a problem myself and I want that problem to go away. And so, you know,
+
+I want to be able to access a shared vehicle easily. So I'm going to build that service so that it exists. I want to be able to book a train easily. I'll build that service so it exists. I want to organize football more easily. I'm building that service so that it exists. And when you're talking about like macro level change, and how the energy infrastructure vision needs to be developed and delivered by a government, that's not the same type of problem. It's very
+
+Jamie Andrews (54:04.429)
+inevitably requires huge levels of investment and we need to be ready to take some collective risk on how that investment gets a return. And I think one sort of new framework that I've been very interested in and I've fully bought into is this notion of abundance. So don't know if you've come across a New York Times journalist called Ezra Klein.
+
+And he's written a book with a guy called Derek Thompson. And that book is called Abundance. And it's essentially saying the environmental movement from the 70s onwards has taken a kind of let's try to limit damage, damage, limitation approach to how it engages in politics. It's like, all these big industrial polluters are doing terrible things. We need to stop them and safe, safeguard the environment, safeguard our towns and countryside so that we can
+
+live in the world without this damage being caused. And that's one way to look at environmentalism. It's important to prevent damage, obviously, but it's not very exciting or inspiring. And what it's saying is it's now time for us to look instead to become builders. We need to build the future that we want as opposed to just limit the damage that we previously, you know, that's how the whole movement started, was through damage limitation.
+
+But by building the future that we want, I that means investing very heavily in R &D. That means making sure academics are empowered to do projects that might not actually deliver results, but one out 10 of them will. And I think that those sorts of that sort of problem solving where you're looking at where science meets policy. That's really important to fund properly and to be part of a kind of
+
+coherent vision for how we're building a better future and get people excited about that future as well. But yes, I'd say that's quite different from the kind of individual entrepreneurial activity that I'm doing when it comes to solving a problem that I'm experiencing in my life.
+
+Matthew Brown (56:18.737)
+Yeah. Well, maybe. Yes. So there's two differences there. Let's maybe move on to actually I was going to say that there's a there's one of my previous podcast guest, Maris Kaufman, she's a senior academic and she works across finance, construction, environmental matters.
+
+And I think her thing would be quite aligned. She's been in the sector for 30 years and she says, look, we've known about this for a long time and...
+
+hasn't been solved. There's been progress, but things haven't been solved. And I think maybe the sort of build to improve rather than minimize risk as a way of framing the whole debate could be a really interesting and engaging level, both at a policy level and at an individual level. Everyone likes a good story, right? We can do this. So maybe we'll come back to that. And I think we're going to go into the doing section in a minute and maybe talk about that within that. We'll see if we have time.
+
+But just thinking about doing, so the final third section is about doing how you make an impact in the world. I think it'd be really interesting to hear from you about some of your individual practices around managing your time, managing your attention. You've got...
+
+a number of businesses. You've got a never-ending, challenging housing project or house construction project. You've got a young family. Could you share for the audience a little bit about some of your practices around managing time, attention, responsiveness, prioritization? Is there anything you could talk about there which would be usefully shared?
+
+Jamie Andrews (58:01.166)
+Sure. And I guess I'll do that in a way which is honest as well, because I don't think I'm perfect by any means. And I think some of the habits I've got to, you know, need to be addressed. until recently, I was actually splitting my time across the week between all the different things in quite an ad hoc way. And that was because a lot of my work with Squaddle requires
+
+unblocking our developer so that he can carry on working and go, you know, and that means that when he finishes something, I need to review it as soon as it's ready. Otherwise, he's going to be blocked. And, know, that's a simplified way. Obviously, there are other things you can get on with while he's blocked often. typically, it's necessary to kind of have frequent contact, but for short periods in order that
+
+he can carry on and be unblocked and he can be productive. But for me, that's very challenging because it means I'm constantly context switching. And I'm going from one thing I'm doing on Tadani, then I'm going to Skoda, then back to Tadani, then I've got something to order for the building project or got to go meet an electrician to discuss what his priority is for that day on the building site. So I've kind of muddled my way through for a long time like that. But recently, I've actually
+
+Matthew Brown (59:08.977)
+Yeah.
+
+Jamie Andrews (59:28.543)
+realised, and I kind of knew this already deep down, it's much better to actually divide that properly and say these are the days I'm working on this project and these are the days that I'm working on that project. And I still work quite a lot in the evenings, so it doesn't mean that I'm doing less work overall, but I'm compartmentalising my time in a much healthier way, and I'm dedicating specific hours and I've managed to
+
+set up all my slack notifications so that I'm not disturbed on the days that I'm not working on each project. And I can still dip in, but I'm not being bombarded with the notifications. And the same goes for email. So I'm now kind of doing that in a healthy way using the tools I explained earlier, particularly Reflect to plan each day. But I would say being self-critical, one thing that, well, I don't know.
+
+I'm a big fan of inbox zero. So I find it, in order to have the head space to think creatively about how to solve a problem, I can't really do that if I've got a million emails that I know need responding to. So I spend a lot of time making sure my inbox is down to zero before I can crap on and do something else. That doesn't mean I necessarily respond to all of the emails. And I use the Gmail snooze function quite a lot.
+
+So if I kind of know that I'm not gonna be getting to something until I have a dedicated period of time to look at it or I'm for somebody else to respond, and I snooze emails and I can snooze them, obviously for a week or a few days depending on, that means they go for my inbox, but then they pop back up again when I've decided that's a good time for them to pop back up. And that gives me the head space to think, ah, my inbox is clean. Now I can go away and do that deep thinking. But as I say, I think,
+
+I perhaps do that too much and I still feel like I check in with my emails perhaps more than I need to because it's a habit and it's a trigger. It's psychological trigger of, you know, if I've got nothing else to do or I failing to do that kind of outward looking intentional, what am going to do next? I can go back to my email as a kind of crutch, although I'll find something to do there. So I think there's
+
+Jamie Andrews (01:01:49.356)
+definitely more improvements I could make on that. But one of the recent changes I've made is having it so I don't see how many emails I've got coming in. And I have to actively go to the emails to check that. And that's actually made a really big difference in terms of how easy it is to develop a period of non distracted work.
+
+Matthew Brown (01:02:09.979)
+Yes, I think this is interesting. So a couple of observations, first of all, on the. If we allow other people's to your point about the electrician or the developer, sorry, the developer, you need to unblock if we allow unstructured interruptions at any time to steal our time, a couple of things happen. First of all, our attention gets sliced up. So you and I deliver our best work when we have.
+
+two hours of uninterrupted time. And again, Cal Newport's talked about this in deep work. don't know if you read it, but he says it's interesting. You we all need this. But the interesting thing he says is returns to time and nonlinear. So two hours is a lot more than twice as good as two lots of one hour, because when you really, you know this, when you really get into something, the insight pops out and you go, right, it changes everything. So to the extent that we allow other people's stuff,
+
+Jamie Andrews (01:02:43.949)
+I've not.
+
+Jamie Andrews (01:02:55.317)
+Mmm.
+
+Matthew Brown (01:03:06.352)
+to slice up our block of two hours into two blocks of one hour, there's a real cost to us and the work that we're trying to achieve. And one of the things I work on, I've only in the last year done this for myself, but I definitely do with my coaching and training clients now is really proactively use the calendar.
+
+Jamie Andrews (01:03:13.163)
+Absolutely.
+
+Matthew Brown (01:03:27.771)
+both as a tool to commit to yourself what you're going to do in blocks of time and to enable other people to see that you're not available within a more corporate setting. And that works extremely well. So I'm thinking one of my engineering clients, one of the challenges they all had was there was a culture whereby if you get invited to a meeting, you don't accept until the day or decline. You just allow them to double park, triple park, quadruple park.
+
+then on the day you decide which of those four people you're going to let down. And it just makes life impossible for everyone because someone sends out the meeting invitation, three weeks later someone cancels, so you just put three weeks into the project. So proactive calendar management for me is proactive attention management.
+
+And since I sort of brought these obviously linkable things together, life's got a little easier. So for things where if I needed to unblock a developer, I would say, right, Dave, whatever his name is, we're going to meet nine to nine 20 every day, every single day. And if you don't need me to say not needed, that's fine. But otherwise I'm going to be here. Otherwise, what I can't have is you pinging me at 10 15 saying, ah, I think I need you.
+
+So the sort of scheduling stuff, there's something in that. The other thing.
+
+Jamie Andrews (01:04:47.531)
+Yeah, I we do, I'd use a daily stand up as well. It's very important way to and rather than doing a physical meeting stand up, I just do, I encourage my teams to do daily stand ups via just a written summary of what they worked on previously and what they're intending to do that day. And I try to do the same kind of thing to myself. Just like I said, at the beginning of the beginning of the day. So yeah, but I think calendars great.
+
+Matthew Brown (01:04:51.003)
+Yeah, so.
+
+Jamie Andrews (01:05:17.257)
+meetings, I mean, I have to say, I would hate to work in a corporate environment where there's loads of meetings happening all the time, and I wouldn't last five minutes. I'm very anti meetings unless they're really needed. And I think that often the number of meetings can kind of be a tell for how unhealthy a work culture is. And I think if you need to have meetings to unlock something and make
+
+Matthew Brown (01:05:42.194)
+Yeah.
+
+Jamie Andrews (01:05:45.262)
+the culture healthy and make sure that you're working productively together, then obviously you need to have a few meetings to do that. But if your ongoing work culture is meetings, then I don't think that's... Hang on, it's my phone ringing, sorry.
+
+Jamie Andrews (01:06:04.759)
+Sorry, I don't need to.
+
+Jamie Andrews (01:06:10.989)
+Sorry, going to have to edit this out. So, yeah, I think that, so it's my bloody mother-in-law, constantly ringing me. But I do feel like this is an important point I want to make, which is like, for me, I have periods of stress when I'm having more meetings. And then when I feel like we've resolved,
+
+Matthew Brown (01:06:14.109)
+Hurry.
+
+Matthew Brown (01:06:23.549)
+Well, so to your point, that's fine.
+
+Jamie Andrews (01:06:40.235)
+how we're all working together as a team. I have more periods of deep work and everybody does. We have fewer meetings and you can kind of get into that rhythm of like you say, you know when the meetings are that you need to have some meetings, you know when they are. But if meetings start popping up because people are trying to solve problems by having meetings, that's often for me a symptom of an underlying work culture problem.
+
+Matthew Brown (01:07:05.905)
+Yeah. So you talked about organisational health. Yeah, it is. So.
+
+Jamie Andrews (01:07:06.657)
+which I think probably is prevalent in almost all corporate environments. I mean, I think that probably you know better than me, you get more exposure. But my from the outside, my assumption is lots of corporate environments suffer from quite serious work culture problems that could be solved by having fewer meetings.
+
+Matthew Brown (01:07:30.997)
+I think I'd go along with that and let me just say talking about organisational health here's how it goes wrong. We as a team, we are don't know whatever sort of company we are, a big corporate, we are a bit behind. What we need is some meetings to help things get back on track. Those meetings need quite a lot of comms and email and information flows around them. So the percentage of our week taken up with meetings and related comms has gone up and our available deep work.
+
+availability has gone right down as a result of the
+
+demise of deep work capability, we're a bit further behind on the project, so we need more meetings. So it's inability to do the proper work feeds meeting and email requirements, which removes further the ability to do proper work. So that's the spiral that companies get into. And most companies, to a greater or lesser extent, are in that sort of situation. People spend all day dealing with email and having meetings. And actually, you and I have been out of the corporate world for years.
+
+And okay, our work is different, but we still have to deliver impact. And I think something about, and I talked to clients about this, about zero-based meeting budgets. So let's just assume we don't need any. Which ones would we bring back in? How can we avoid having significant, how can we set ourselves up so we never spend more than 45 minutes a day dealing with email? These are all solvable problems. And they're not easy to solve, but they're solvable.
+
+But the upside is you go from having an hour a day available for proper work to having five hours a day available for proper work. And the non-linearity of the returns to deep work time.
+
+Matthew Brown (01:09:19.133)
+are noticeable in those sort of blocks of time. And then you compound that over a year and you can build a really high performing team. So that's one of the things we look at quite a lot is what are the things we need to do to push down the time wastey? And what are the things we can do to build compounding across a year behaviors that really deliver value for the team? Does that make sense as a framework?
+
+Jamie Andrews (01:09:41.14)
+It does. Yeah, absolutely. what you've as you've been talking, I've been just thinking about how AI is revolutionizing all of our work, because, you know, it's difficult to talk about in some ways, because I know how profound the changes are going to be for so many people. But for me, having gone from working with developers who are human, I'm now basically, I'm starting I'm still working, I still will be in
+
+I still intend to work with human developers, but their role is changing as well. And we're all becoming managers of AIs. And so when I would have previously been waiting for a human to get back to me and tell me how they're going to solve a problem, and it takes a few hours or a few days, I'm now waiting a minute or two for AI to solve the same problem. And it's
+
+interesting for me because I still feel like I'm being productive and I am. I'm being very productive working with this technology. But in terms of my flow state, which is something we haven't talked about, but getting into that flow state, that deep thinking flow state, it's interesting because I still have to wait for the AI. I'm in some form of flow state when I'm reading what the AI has come back with and deciding what I need to ask it next. But whilst it's doing its thinking,
+
+I've got these little blocks of like one minute, two minutes while I'm waiting for it to do its thinking and come up with a plan. Well, I'm just sort of twiddling my thumbs and I'm finding this novel kind of work situation thing emerging. What do I do in these two minutes while I'm waiting? Do I try and get through some emails? Do I try and read a blog post? Do I just sit there and meditate? It's a novel thing and I don't have an answer to that yet, but I think that is going to be one of the things that we all
+
+are going to end up having to sort of work out. It's like, what does our working life look like when we're essentially delegating things to machines that otherwise we were delegating to humans?
+
+Matthew Brown (01:11:50.589)
+I think it's an interesting question because, well, I can answer what can you do in one minute and answer nothing, nothing of any real value. So I would just meditate or look out of the window, play with the dog, you whatever you need to do, because there's nothing of value you can do in that time. But I wonder if we should, and this is just since you mentioned it, I think it's an interesting thing to think about. We should treat
+
+Jamie Andrews (01:11:58.126)
+Yeah.
+
+Matthew Brown (01:12:11.933)
+AI engagement for that sort of work, a bit like we treat email. So you don't send an email and sit around waiting for it to come back. mean, it might, because as a human on the end of it traditionally, it might be an hour, two hours or two days. I think maybe the same thing with AI. I'm going to use, I'm going to...
+
+in discrete blocks, nine o'clock, 12 o'clock, four o'clock, go in and manage my AI developer team. The rest of the time, I'm going to plug in my thinking because I know that for the AI engagement, it's going to happen very quickly and the quality is going to be very good. We don't to worry about it too much. My challenge is not managing AI. That's just a speed thing. My challenge is doing the deep work thinking outside of my engagement. I don't know. I think this is, that's my thought on it.
+
+Jamie Andrews (01:12:59.521)
+Yeah, I mean, I don't know, it's hard because the AI is doing deep thinking as well. And so it's, it's a partner for my deep thinking a lot of the time. And so it's, and then, yeah, and I guess like, maybe I'm overstating the problem with waiting for a minute for it to come back with its, its thinking, but because for me, the idea of doing it in blocks, like you just described,
+
+What's happening to work is it's being compressed. So what I would have had to wait days to achieve because I'm having a developer having to go off and scope something and do some research and Google and work out what best tool to use. The AI can do that in a tenth or even a hundredth of the time. And so the sequencing of where I previously would have said, here's the brief.
+
+come back to me when you've fulfilled the brief and then we can move, you can unblock me and I can unblock you and we can move on. That is just happening now in a minute rather than a day. And so that compression, it's just, it's so profound. It's in it's, you know, like I doing it last night, every time it happens, but the amount I achieved in two hours after dinner last night would have taken a week five years ago with a competent qualified developer. And it's
+
+Matthew Brown (01:14:20.455)
+Yep.
+
+Jamie Andrews (01:14:25.365)
+I just can't overstate how kind of revolutionary it is for my productivity, you know, my own as a manager of a starter. But I don't know how that will impact us all collectively in the medium to long term, because it's going to be so profound. And it's, know, if thinking about corporate teams, having too many meetings,
+
+I would imagine that a lot of those problems are to be solved much more quickly with fewer humans in the room. And how that's going to pan out, I have no idea. But it's not going to be predictable.
+
+Matthew Brown (01:15:06.045)
+It's not. And I'm ignorant about AI and its possibilities to be able to seek to change the topic. But just a quick thought on that is this, that since we had network computers, digital email, all that sort of stuff, the challenge for me, and I've expressed this in newsletters and...
+
+work with my clients is that all the technology steers us towards doing things quickly. Email, Slack, but...
+
+not much of it has steered us towards doing things well, given that we as humans can either do things well or do things quickly. And the technology has been steering us towards that. Corporate culture has been steering us towards greater responsiveness, hyperactivity. And I just wonder if both the benefit and the challenge of AI is that from my limited use of it,
+
+It does things brilliantly. So I get AI to write anything. It always writes it much better than I ever could have done. It's always recognizably AI writing, so I have to translate it into normal English afterwards. But so the quality, this really helps us with the quality and it helps us with the speed. So I wonder if the opportunity for Jamie and for the millions of Jamie's around the world is to say,
+
+My job is to manage AI, which is an enormous force multiplier for the amount of impact I can deliver compared with how I was working even five years ago, right, three to five years ago. That's gone up by a factor of maybe 10, maybe 100, whatever it may be. The downside of that is the way I'm going to be working is...
+
+Matthew Brown (01:16:54.309)
+Unblock AI, wait a minute, unblock again, wait a minute. And this is weirdly, this is a really miserable Victorian factory type of working. Do something, sit around, do something. It's almost an industry. You are not the machine, you are a cog in the machine. So maybe your challenge needs to be, to what extent do I want to do that? Do I want to unblock AI and then go for a walk? Or do I want to do unblock, do I want to batch process all of that
+
+the morning and then just take the afternoon off, right? I've created so much value today. I know what you mean that it's a challenge but it's a really good challenge to have. That's all the work I need to do to build, I can build my business in three days at a cost of 500 quid rather than two years at a cost of two million.
+
+Jamie Andrews (01:17:49.057)
+Yeah, I mean, that's very much the optimistic way to look at it. I like that. That's yeah, and I like and maybe I should take heed of that. However, there's also decided me which is acutely aware that the barriers to developing what I'm developing have just been reduced massively. And so it's not just me working on this. It's anybody in the world who wants to develop the same idea has the same barriers come down.
+
+Matthew Brown (01:17:53.019)
+Yeah, maybe.
+
+Jamie Andrews (01:18:18.369)
+situation. And so I can't help but think, I need to be doing this all the time right now, because suddenly I can. And it's quite difficult to get out of the mindset that I should just be like, constantly productive, because I'm able to do that in a way that I never have done before. And I'm kind of a combination of excited and overwhelmed by that potential. But I struggled to think, and maybe this is just my own brain being too
+
+kind of focused on the goal. But I do struggle to see it as a liberation. I see it more of a like opportunity that I must grasp. But yeah, but you're right, I should probably take more time off and see myself as, you know, able to achieve so much more in the time that I've got that I can take more time off. otherwise, but what I'm instead doing is just thinking, look how much more I could achieve.
+
+Matthew Brown (01:19:20.045)
+Because we're all programmed to that. mean, so what about so it's all about stacking, right? So you you have a gearing effect. You're it's not you using one AI, it's you managing a series of AIs. Could you could you arrange your working life such that you hire someone who's really good, a mini Jamie, that you pay a decent amount of money and you talk to this person once a day for
+
+20 minutes and you take the rest of the day off and walk the dog and touch the sun. I don't know. If we can, if we can.
+
+Jamie Andrews (01:19:53.698)
+I mean, that's kind of you could argue that's what I do with with a developer rope and you know, he can he can go he's doing that. But I can do it too. And so that's Yeah, but yeah, I suppose it depends on your ultimate goal. You know, am I am I trying to maximize my own well being or am I trying to maximize the success of my startup? And again, back to that whole productivity happiness overlay.
+
+So yeah.
+
+Matthew Brown (01:20:23.911)
+We're sort of always coming back to where we started. I think I'm just looking at the time, Jamie. I'd like to wrap up if we could. I this has been a really interesting conversation. So thank you for taking the time. A couple of questions for you just to sort of round off at the end. So you are now a seasoned entrepreneur. I don't want to speculate, but I guess your early 40s or something like that. If you were giving advice.
+
+Jamie Andrews (01:20:27.085)
+Yeah.
+
+Jamie Andrews (01:20:35.361)
+Let's go.
+
+Jamie Andrews (01:20:48.459)
+Yeah.
+
+Matthew Brown (01:20:52.765)
+now, of top three productivity tips in the world we're in now. What would you say to a 20 year old Jamie starting off now? What would you recommend?
+
+Jamie Andrews (01:21:08.395)
+Don't go on social media. Meditate. Exercise. Those would my top three tips.
+
+Matthew Brown (01:21:11.741)
+noise.
+
+Matthew Brown (01:21:18.043)
+It's interesting, I mean, I would, apart from the exercise thing, I would go along with all of those. But how interesting, none of them are really about getting better work. It's all about self care. Really.
+
+Jamie Andrews (01:21:29.067)
+Yeah, I mean, I guess on the work side of it, I would say solve a problem that you experience. think too many people who want to kind of go out and do something exciting, they say, I really want to do my own thing. But unless you know what the thing is that you need, you need to have something that's driving you. And for me, it's always been solving a problem that I have experienced. So like Squaddle, nothing to do with the rest of my career, really.
+
+Nothing to do with climate change, doesn't do with energy. It is to do with technology. So obviously that's, you know, how I know how to go about it. But I just literally was experiencing this problem, getting really frustrated. And I wanted to stop experiencing that problem. And that's what's driven my sense of purpose with that startup. And I think too many people think they want to do a startup or they want to do something. They try and then they go out and try and find a problem. And I've always been completely bewildered that people think that's a good idea.
+
+because it's never going to work. If you're trying to find a problem, it's always going to be a square peg and a round hole kind of situation.
+
+Matthew Brown (01:22:36.475)
+Yeah, start with the problem. That's...
+
+Jamie Andrews (01:22:39.809)
+Yeah, wait for a problem to come along. If you haven't got one, just wait.
+
+Matthew Brown (01:22:44.637)
+I have got a brilliant transport problem startup idea. I'm going to share it with you separately, Jamie. It's going to transform everything. But that's a separate conversation. Listen, it's been great today. Do you have any, for me and for the audience, do you have any book recommendations, fiction or non-fiction, anything you like?
+
+Jamie Andrews (01:22:50.261)
+Okay, interesting. Okay.
+
+Jamie Andrews (01:23:01.965)
+I've just finished listening to Enshitification by a guy called Corey Doctorow. And he's made it up, but it's now a word. Yeah. So Enshitification, it looks at why the internet has got worse over the last 15, 20 years. And yeah, it's a really interesting and important book.
+
+Matthew Brown (01:23:11.453)
+Is that a word?
+
+Jamie Andrews (01:23:32.077)
+It gets quite dry and technical on the how do you regulate commercial activity and with a quite heavy focus on the US. But really interesting, highly recommend it. And also I mentioned earlier Abundance by Ezra Klein and Eric Thompson. I would recommend that as well. Yeah, otherwise I haven't read much fiction recently, which I'd like to fix.
+
+But yeah, so those are my two non-fiction recommendations.
+
+Matthew Brown (01:24:08.167)
+Thank you, Jamie. That's really appreciated. Well, it just remains for me to say thank you to you for everything today. We talked a lot. We covered a lot of ground about. And I think...
+
+Productive versus happy is the overall theme we've talked about. And it sounds like, you know, since I first met you 20 something years ago, when you were both productive, but I would, don't know about happy, but certainly burning with the desire to do something, you seem to have maybe got the balance right. And maybe that's a good lesson for all the audience, all of us to learn that it is doable.
+
+Jamie Andrews (01:24:38.581)
+It is doable, but you always have to keep an eye on it as well, because I think it's not a fixed moment in time. But yeah, I definitely agree. I've learnt over my wise years now that it's possible to have both.
+
+Matthew Brown (01:24:55.91)
+Thanks so much, Jamie. We'll see you soon.
+
+Jamie Andrews (01:24:56.994)
+All right, thank you, Massey. Take care. See you later.
+

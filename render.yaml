@@ -1,0 +1,20 @@
+# Render deployment config — see https://render.com/docs/blueprint-spec
+# Static site: Render runs `npm run build` on every push to main,
+# then serves the ./web directory.
+services:
+  - type: web
+    name: btd-newsletter-studio
+    runtime: static
+    buildCommand: npm run build
+    staticPublishPath: ./web
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()

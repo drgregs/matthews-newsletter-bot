@@ -1,0 +1,513 @@
+Matthew Brown (00:00.216)
+to start off with Steve welcome to the show thanks for being here you say something I'll say I'll say something which will just summarize what I think your career has been about and invite you to talk on that and then we'll get into the being bit the thinking bit and the doing bit does that sound alright as a okay
+
+Steven Chapman (00:24.206)
+Sounds good. That sounds good. Sounds good.
+
+Matthew Brown (00:28.42)
+you can hear, just getting over a cough, so God knows what it's going to sound like. A lot of spluttering we're going to need to edit out. Okay. Steve, welcome to the show. Great to have you with us today.
+
+Steven Chapman (00:42.862)
+Thank you.
+
+Matthew Brown (00:44.878)
+Let's maybe kick off with, I was just thinking how to summarize what you do and invite you to maybe reflect on that. But I was thinking that you might say it's helping organizations understand whether they're genuinely having impact in whatever they're trying to do. They're genuinely making a difference. And then to see how they can improve. Do you think that's a correct summary of your work?
+
+Steven Chapman (01:10.934)
+Yes, well, I think it is a very correct summary. It may be limited in terms of just being backward looking. the way you're stating it is, what you have done, did it work? But we can also use some of the tools that we have in monitoring and evaluation to do due diligence on the likelihood of things working going forward.
+
+Matthew Brown (01:36.986)
+So it's that about program design that's saying, okay, we can see you doing this if you want a better impact, let's try doing that.
+
+Steven Chapman (01:43.85)
+Exactly. you know, what lessons have been learned in the past? What might maximize your likelihood of success going forward?
+
+Matthew Brown (01:52.974)
+Okay, so could you for the possibly uninformed viewer, could you give us an example of, you can be as specific or unspecific as you like this, the type of program in terms of desired social impact or other impact, magnitude of spend, could you just give a flavor of something you might have worked on or might work on?
+
+Steven Chapman (02:12.558)
+Well, most recently I was working for the Global Fund for AIDS, Tuberculosis and Malaria in Geneva. that is today, even with the big budget cuts that have happened in foreign aid, it is the largest global health organization. And last year, think it distributed about 6 billion US dollars to 120 different countries.
+
+and was seriously important in terms of working on infectious diseases in the world. monitoring and evaluation was central to what that organization did in terms of understanding what activities would be the most cost effective in terms of saving a life. And if you take the case of AIDS in particular and with the advent of
+
+treatment drugs or drugs that actually suppress the disease, it was highly cost effective or it is highly cost effective and it has led to a 70 plus percent reduction in infection rates. Deaths have gone down from three, four million a year to 500,000 a year. And this, by the way, might be something we edit later after I relook at the number.
+
+Matthew Brown (03:37.782)
+Yeah, that's fine, of course. Okay, well, just to get a flavor for the site, so six billion, that's just a monumental sum of money. I think you're gonna say hundreds of millions, but no, we're talking about billions of dollars.
+
+Steven Chapman (03:50.368)
+It's billions of dollars and this has been growing over the last 25 years. So there's been a huge commitment to, really since about the year 2003, there's been a huge commitment to global health. In part that, you also see that with the Gates Foundation and others, it's billions of dollars going into this work and it does really require billions of dollars to be able to have the impact that we're having.
+
+Matthew Brown (04:14.702)
+Yeah, yeah. And I mean, just to give us a bit of background, I was looking through your profile in preparation for this call and what really struck me is a lot of people I talked to and...
+
+work with have sort of found a winding path to where they are now. did a bit of this and a bit of that and they ended up... Whereas yours has been strongly themed for a really long time around monitoring and evaluation, hasn't it? I mean, I'm kind of almost back to the day zero. I was just wondering, you know, what made you get into it and what's made you not deviate during that time?
+
+Steven Chapman (04:55.07)
+Well, yeah, my story, I go back to 1989 actually, I guess I was 27 years old. I had been a Peace Corps volunteer in Togo in West Africa prior to that. so I sort of, you know, learned to speak French, I learned how to operate in Africa. And I got a job in 1989 at a nonprofit organization that was sort of mounting the biggest effort.
+
+to date at distributing condoms for AIDS prevention activities. And it was a small organization with limited budget, but it was working at a massive scale and it was very important at the time. Still is very important organization actually. And the first day I go in and my predecessor is handing over assignments to me and he gives me one of them and it's got this little table on it and in the rows are the countries where condoms are being distributed.
+
+And in the columns, are a number of condoms distributed this past month, maybe year to date and some other things. And he showed me it, he said, you got to fill this out by the third of every month, but don't spend a lot of time on it. No one reads it. So, okay, great. So I work on it every month and actually I find it interesting.
+
+And I could see why no one was reading it because you really did have to study it. And, you know, as I'm plugging in the numbers, I was studying it and I was starting to see, you know, some countries are doing, seemingly doing well. And, but it was kind of hard to see. It was just a sort of descriptive table. So I decided that to do something that turned out to change my career and maybe put, me on this, this, this linear path over the years, which was, was I put a denominator on the number of condoms distributed.
+
+year to date, or maybe I annualized that number, I don't even remember. And by doing that, I came up with a new column called condoms distributed per capita, because the denominator was based on the population size of the country. And then I sorted it into this sort of league table. So you have some countries that were front runners on the league table, had high ratios of condoms distributed per capita, and then there were all the rest of the guys in fear of relegation, maybe.
+
+Steven Chapman (07:14.686)
+And I sent it out. And the good news was, it turns out people were reading this document. The less good news was that if you were at the bottom of the table, you were not happy. You were defensive actually about why it is that your condom distribution per capita level was much lower than maybe your neighbor was. And people had all kinds of theories at the time. Well, we're less urbanized or...
+
+or knowledge of AIDS is less in this country, et cetera. And some of these ideas I could actually test. So, did level of urbanization actually correlate with condoms distributed per capita? No. And I checked so many things like age of the program, no. And then finally, it probably took me a while, was slow to come up with it, but I then realized, well, actually price and quantity consumed.
+
+are, you know, the law of demand, the higher the price goes, the lower the quantity consumed. And in theory, it's a strange organization because in fact, it was receiving condoms for free from public sources, but then it was turning around and selling them into the private sector at a highly subsidized price. And the reason it was called social marketing or is called social marketing and the idea being that, you you could actually distribute more of them through
+
+itinerant vendors and pharmacies and kiosks and things, then you could by just giving them away. And they'd be available late at night and things like that if you gave a little incentive. And there was a theory within the organization at the time that as long as the cost of the, or the price of the condom was not above two cigarettes, that, know, so there was a two cigarette benchmark that it would be affordable to everybody. And, you know, I thought, well, maybe the two cigarettes were...
+
+sort of the same price across Africa. But when I put a denominator on the price of, just using per capita GDP, which varied by country, and the cost of the two, or the two cigarettes actually varied by country and the condoms did too. And there was quite a lot of variation. And then when I correlated that with condoms distributed per capita, it had a profound impact on the organization. It became clear.
+
+Matthew Brown (09:18.041)
+it.
+
+Steven Chapman (09:36.13)
+that if you price the condom above a certain level, you would never get to a high volume of condoms distributed per capita. Influence the organization, even to this day, this remains sort of an important finding in terms of their work and not only in condoms. And it had a huge impact on my career. I went to public health school, became more trained, I sort of worked on this table.
+
+for maybe half of my career in one shape or form, making it better and better. And yeah, it really launched me. So that's how I got started in doing it.
+
+Matthew Brown (10:14.724)
+Well, let's maybe move away from condoms even briefly. I'm interested in, you know, the format for the podcast is we talk about three components of Steve, right? So there's the being component, how you show up personally and culturally, the thinking bit, which is how you make good decisions, and then the doing bit, which is how you achieve impact in the real world. And it's interesting, you've been talking a little bit about data. And I think my first...
+
+thing to reflect on in the being bit is, I guess when we started off when you were in a low data availability environment, I don't think anyone has that problem nowadays. There's so much data on everything. I just wondered, maybe earlier on, but maybe today as well, how you learnt to operate in an environment where you just, you never get all the data, right? I mean, no one ever.
+
+And when you're dealing with multi-billion dollar programs where the outcomes really matter, how do you say, I think we're okay to proceed on this basis?
+
+Steven Chapman (11:27.286)
+It's a challenge. Your question makes me think of Donald Rumsfeld, if you remember him. He was the Secretary of Defense in the United States for George W. Bush. the guy had a lot of flaws, but he came up with a really famous saying that related to certainty and uncertainty in decision making. And he had this quotation related to the known knowns.
+
+the known unknowns and the unknown unknowns. And I don't know if I thought about it before he said it, but it really resonated with me because that's in fact how I work in a situation of uncertainty. particularly in public health, but also in poverty alleviation work or protecting the environment work or other things that I have done. There are certain things that are known knowns.
+
+Matthew Brown (12:05.285)
+Yeah.
+
+Steven Chapman (12:23.518)
+I always think in terms of my work that it is incumbent upon me to know these things. It's silly not to know the facts. It's silly not to know what works. And so there are things that may not be completely certain, but there are lessons learned that need to be known and brought forward. So I always think it's my responsibility to have read the evidence. Then I think it's
+
+That allows me then to define what the known unknowns are, I guess, and the known unknowns create the framework for a monitoring and evaluation system. So if you know you don't know certain things, then you need to commit resources and have a strategy for actually measuring and trying to learn about these things as best you can and bring that into the decision making. On the unknown unknowns,
+
+There's nothing you can do other than be, I think, cautious. Particularly, you know, if you're doing a public health intervention or you're intervening with communities and ways of trying to change their behavior to do something differently, those actions can have harms attached to them. And so you need to, you know, be pretty confident that you're not going to harm somebody.
+
+from your work and my advice usually is just to start small and put into application the known knowns, discover more of the known unknowns and give the unknown unknowns a chance to rear their ugly head and so you can mitigate the risk before it's too large scale.
+
+Matthew Brown (14:09.692)
+And that seems to fit in with the anecdote you're just telling about your condom spreadsheet. For example, the shape of the demand, knew a known unknown was, you knew there was a demand curve for condoms based on price.
+
+you didn't know what that shape was. And actually the denominator work, the rebasing to GDP per capita or something like that enabled you to drag it from unknown unknowns into semi-known nodes. And that was a big step, I mean, both for the program you're working on and for you. So that makes perfect sense. And I guess it takes me to the next thing, which is given you've been on this.
+
+crusade that started from one spreadsheet 35 years ago. What sort of kept you going, right? And I'm interested in exploring two things maybe. One, what's been the internal drive because with your skills you could work for an investment bank and deliver economic returns.
+
+but you choose to work on social returns. So has it been innate internal curiosity that's driven you or has it been delivering impact externally or both? How would you characterize it?
+
+Steven Chapman (15:22.83)
+Yeah, it's probably intrinsic in some ways, but I don't know if that's a good description. know, Bill Gates calls himself or describes himself as an impatient optimist. And he has a newsletter he puts out every month called the Impatient Optimist. I think the way he describes it is he's optimistic because if he looks at, you know, key health and
+
+social and educational indicators, women's rights indicators over time, he sees improvement. He sees more improvement than he sees things getting worse. Today is better than yesterday in his optimistic reading, or his reading and he comes to an optimistic conclusion. He's impatient because he's got a desire to speed that.
+
+And he's got enormous amounts of resources, cash and intellectual power, not only himself, but his huge foundation to speed our advancement. And you look at the likelihood of a child living until the age of five, that has improved so dramatically over my career. Unwanted fertility has plummeted.
+
+around the world to the point now actually where the people are worried about fertility being too low. But when I started in this work, fertility, still in West Africa for example, is still very high. And a lot of it is unwanted and it causes trouble for women and families and for the children themselves. So yeah, there has been huge progress. And I think I too am an impatient
+
+Matthew Brown (16:48.495)
+Yeah.
+
+Steven Chapman (17:13.684)
+optimist. When I look at the data, I see progress. When I think of how I could spend my time, a desire and impatience for progress. And I get frustrated working in this field when I see people doing things that are unlikely to accelerate progress and maybe in status quo. But I see more positives than negatives, I have to say.
+
+I don't want to be polyamish about it. Climate change is a real problem. But there is progress, in my view, progress being made to reduce emissions. It's certainly not fast enough. Biodiversity is a problem. Plastics in the oceans is a problem. All kinds of problems out there that we don't really have our arms around completely. But I do believe in the ability of human beings to get their arms around it and to act eventually.
+
+Matthew Brown (17:41.913)
+And...
+
+Hmm.
+
+Matthew Brown (18:10.176)
+So on that, mean, given that you have visibility across all these domains you just mentioned, and this is getting a little bit off topic, but I'd be interested to know what do you feel is the problem, which is not being addressed. mean, they're all being addressed to an extent, but what is the one that's being under addressed out of those sort of things you've talked about? Do you have a feel for that?
+
+Steven Chapman (18:34.568)
+yeah, I don't, I don't, I don't know if I can answer that off the top of my head. I don't sit around thinking, there's one thing that, you know, if people would just focus on, you know, I don't know, like poverty, crime, pollution, you know, all these things are real menaces to human liberty and they should be addressed.
+
+Matthew Brown (18:40.048)
+Okay.
+
+Matthew Brown (18:48.239)
+Yeah.
+
+Steven Chapman (19:04.433)
+systematically.
+
+Matthew Brown (19:07.992)
+Okay, so I think an interesting component that's emerging from what you're talking about is everyone involved in this is really emotionally, I don't know if I want to say emotionally invested, maybe emotionally invested in it, There's enormous amounts of money which have come from somewhere. There's a load of clever people planning and executing the projects, people on the ground doing the stuff and there's the end beneficiaries. I just wondered if there's...
+
+You've been in situations, and I think this goes to personal integrity, you've been in situations where the evidence in your dispassionate view points to one thing, either in the program planning or in the program review. It's pointing in one direction, but people want to believe something else. People are going, Have you come across that and how have you navigated that personally? Because that's difficult.
+
+Steven Chapman (19:58.626)
+Well, have to be honest, this has happened to me a lot over my career. And it might be disappointing for you to hear that you can get into these passionate debates about whether to believe the evidence or not. This really happened a lot for me when I was working in philanthropic foundations. these foundations are led by
+
+talented, visionary, social, entrepreneurial people, often wealthy, having been successful, or for sure having been successful in their personal lives, or not for sure, but often being successful in their personal lives. And they believe they can somehow transfer that to improving the world. And they have beliefs about that. And they often lack training, et cetera. one thing I, how do I navigate it? One thing is,
+
+I do tell stories about mistakes people have made in the past. And one of my favorite stories relates to micro finance. if, I don't know if you've heard about that, but it came up in the 1980s and particularly in Bangladesh. And there was this guy named Mohammed Yunus, who's still around. In fact, he was recently suggested that he might become the new president of Bangladesh. So he's a very important person there.
+
+But in Reagan and Thatcher are popular. There's this belief that the private sector was better than government at addressing social problems. And Muhammad Yunus came up with a sort of timely idea within that context of giving loans to poor people. And he had this method of sort of social collateral making. So you get a woman's group together. And I don't remember exactly how that it worked, but either one person or the group would get a loan and they...
+
+They were responsible for one another in terms of paying it back. And there was a risk if you didn't pay it back. And this idea, according to Muhammad Yunus, if you gave loans to 100 people, there was a handful who would escape extreme poverty within a year. So that it was a highly effective poverty alleviation activity. And that led to the Grameen Bank in Bangladesh and versions of the Grameen Bank in nearly every country around the world. It even came to
+
+Steven Chapman (22:21.454)
+to the United States, for example, as a real response, an effective response to extreme poverty and how to alleviate poverty. And Muhammad Yunus went on in 2005 to win the Nobel Prize for this. But at the same time, some nerdy monitoring and evaluation people at something called the Poverty Action Lab at the Massachusetts Institute of Technology.
+
+They had developed a way of actually running sort of the equivalent of a clinical trial, like, you know, like you use for drugs where you randomly give a drug to one person, not give it to another. And you see, you know, what impact that has. They figured out how to do this in the field. So they could, you know, in this case, they could give loans, for example, in one community and not give it in sort of an equivalent control community. And they could see
+
+Matthew Brown (22:59.813)
+Hmm.
+
+Steven Chapman (23:20.61)
+what the benefit was of the loans. And they did it. It was massively funded. They did it in 15 different countries, different populations, different wealth levels, men, women, different kinds of groups, different ages, all these sort of things. And out came the findings. And it found that, in fact, loans did nothing. They were not effective at raising people out of poverty. And worse,
+
+They actually harmed certain people, made them through the loan process, they actually got poor. And these are the most vulnerable people on the planet already. And it was simply because of a belief and a good story coming out of the 1980s that we all bought into forever. And the funny thing also, someone once said to me, you think it's hard to start something new, try stopping something.
+
+And this is the case with microfinance. So there are huge banks, microfinance banks all around the world, many of whom sort of changed their clothing. And they came up with new words for what they were doing. They soften their emphasis on the loans and they sort of worked on savings and blending public finance and private finance and building schools and things like this. But some of them actually
+
+Matthew Brown (24:18.288)
+That's so true! Yeah.
+
+Steven Chapman (24:47.374)
+continued and it wasn't long ago I read a book from published two years ago I think and about Sierra Leone and the microfinance program that continues in its original iteration there and all the harm that it is doing to people including people getting locked up by the police for not paying their loans back and know in a close link between the government and these lending institutions. So you know
+
+Yeah, so how do I navigate situations? First thing I tell the visionary social entrepreneur that wants to work at massive scale is like, not so fast, be careful. You have an ethical obligation, I think, to understand what you're doing and unleashing. And yet at the same time, I don't want to stop ideas, but there are ways of doing things at small scale, beta testing, A-B testing.
+
+Matthew Brown (25:27.6)
+Hmm.
+
+Steven Chapman (25:46.446)
+prototyping, double checking. You don't have to do massive studies everywhere all the time. Sometimes it can be cheaper and faster to the measurement process. But yeah, I do think people have an ethical responsibility to work carefully.
+
+Matthew Brown (26:06.042)
+So in that specific, I mean, that's because I do remember the buzz about this. It wasn't the solution to everything, but it was an easily, I seem to remember it was mobile enabled or some sort of, a number of clever features about the original scheme when it was done. And I had heard that it's, know, it's tailed off. Looking back, do you think, so you talked about A-B testing and piloting, did they fail to do the necessary work in advance? Or was there something in the...
+
+the way it was set up that meant that the bad stuff that was hiding in the unknown unknowns could never be uncovered in advance. Well, I mean, do you have a thought on that?
+
+Steven Chapman (26:43.788)
+Well, so part of it is that we didn't really have the evaluation knowledge to how to measure this. So that's what these clever people at MIT came up with. They went on, by the way, because a husband and wife couple called Banerjee and Duflo, they went on along with another guy named Michael Kramer to win the Nobel Prize in Economics in 2018. Based on the importance of this evaluation,
+
+This is the one moment when monitoring and evaluation actually, you know, came out of its cave and was applauded. applauded in all glow for for its, know, it's great accomplishments. So yeah, these guys are the patron saints of my work. So yeah, we didn't have the capability really to measure it. And so, you know,
+
+Matthew Brown (27:19.834)
+came out of the cave and it was on stage and the bright lights, finally!
+
+Steven Chapman (27:39.203)
+There was that problem, but there's also a desire by people to want to believe this kind of stuff. Yeah.
+
+Matthew Brown (27:44.592)
+Yeah, of course, the impatient optimist would be cognitively biased towards favoring the solution to the stuff he's worrying about. whether you're aware of that or not, it's still there. I'd be interested in moving on to the, so we're starting to talk about the thinking side of things, how you make sense of complexity, how you form judgments. I'd be interested in.
+
+Steven Chapman (27:52.696)
+Yeah.
+
+perfectly said.
+
+Matthew Brown (28:09.976)
+exploring with you what monitoring and evaluation, measuring can genuinely test us. Does it have limits that you've seen or do you think we're on a path to ever better tools and systems and understanding taking us towards ever better outcomes?
+
+Steven Chapman (28:29.474)
+Well, two very important questions. First of all, it can tell us the most important things, but there are enormous limits to it. one example I'm thinking of is the birth of public health happened in about 1850 in Soho in London. And there was a cholera epidemic at the time. And cholera is a bacteria and it's
+
+in the water supply we know now. And it has terrible symptoms, including diarrhea and vomiting and cramps and can shock your system and you can die quickly within a couple of hours of it coming on, in fact, from the shock itself. And the dehydration that comes from it also kills. And there was a belief at the time that there was something called miasma, that bad air. And, you know, in fact,
+
+Even after 1850 in the story, I'm going to tell that belief stayed on for 30 or 40 years before the germ theory came around and discovered viruses and bacteria and other things. But at the time there was a physician named John Snow. And John Snow invented modern public health measurement by going and actually mapping in Soho around Broadwick Street or what was called Broad Street at the time where
+
+these cases and deaths of cholera were happening. And he could see with that measurement technique that they were all clustered. And even though he had every reason to believe that it might be bad air and miasma, he went around and talked to people about their lives, including where do they get their water. And he came to the conclusion that they were all getting their water from the so-called Broad Street pump.
+
+and the Broad Street pump, can see it today in Soho on Broadwick Street outside the John Snow pub. I'll come back to that in a minute. But yeah, he put a lock on the pump. And so no one could use the pump anymore and cholera cases started coming down. this was huge. not only for the people in Soho right then, but in terms of
+
+Matthew Brown (30:32.89)
+Good.
+
+Steven Chapman (30:52.012)
+this sudden shift to the concern about water and led to modern sanitation happening in London and in big cities around the world. So it just shows, you know, measurement can genuinely tell us some of the most important things that human beings need to know. What are the limits? Well, the limits are huge also. know, studies can be carefully done and still not come up with an answer.
+
+They can be carefully done and cost an enormous amount and take forever to complete. These studies can have important limits in terms of their, what we call generalizability. Okay, this may be true in one place, but whether it's true in other places is less clear. yeah, measurement can tell us a lot. Now I would say that not every study has to be expensive. And I was reading it.
+
+Matthew Brown (31:39.088)
+you
+
+Steven Chapman (31:51.724)
+nice story not too long ago about these sort of smiley face things that you see in restrooms and places, like you put, you tap on a green smile if you were happy with your experience in the restroom or, you know, the frowning face if you were not. And it turns out that these were invented at Heathrow Airport and in the toilets there. it put them up as sort of an experiment and
+
+they started to notice that, they had, these things are connected to some sort of dashboard somewhere in the, you know, the back rooms of Heathrow Airport. And some guy was watching it he could see when there was a proliferation of frowning faces coming in. And he started to go out to the toilets to see why, and invariably the toilet would be in desperate need of cleaning. based on
+
+So he set these up all over the place, and then suddenly he was able to predict when he needed to send a cleaning crew to places based on patterns of complaints that were coming up. Then Heathrow learned about this and saw the benefit of it and put it in other places, including in the security lines, and started getting feedback on when lines were backed up too long. And I'm not sure they've completely solved this problem.
+
+But, but you know, the smiley frowny face feedback mechanism, very low cost feedback loop on certain things and is spread everywhere. I see them all the time. And I'm certainly prepared to push the frowny key. If if if I'm unhappy, and I to match my mood, but I do believe it actually it works too. I think it does lead to action.
+
+Matthew Brown (33:19.3)
+Maybe not yet.
+
+Matthew Brown (33:39.984)
+to match your mood.
+
+Steven Chapman (33:46.656)
+And that's the story. monitoring and evaluation is simply this feedback loop. Somehow, if you can in a low cost, quick way, get feedback on something and act based on it, wow, that is a marvelous thing.
+
+Matthew Brown (34:01.232)
+So that's an interesting thing. So a couple of observations there. The beauty of the toilet-based frowny face is it's immediate. I'm in the control tower, 100 yards away. see 10 frowny faces and I can do something. And that's an immediate feedback loop, which time is a factor.
+
+Matthew Brown (34:22.36)
+condom distribution programs. You don't have that benefit because it just takes a long time for the benefit or disbenefit to materialize. I wonder, is there any equivalent in some of the longer term problems that you've tried to address? Anything where you've managed to shortcut that long termness problem?
+
+Steven Chapman (34:45.976)
+Well, we try. know, so one perhaps technical way of describing it is there is a causal pathway between something that, you know, let's say that Heathrow deciding to clean a toilet and actually having a clean toilet. But this also happens with condom use. Getting condoms into a place, making them available, making them affordable, teaching people how to use them.
+
+Matthew Brown (34:47.557)
+Yeah.
+
+Steven Chapman (35:15.554)
+persuading them that it's worth them using it, them using it, and then hopefully, you know, the age transmission is reduced. So there's a causal pathway along all this. And there's evidence at each stage of, you know, whether that's working. you know, at the far end, you know, in terms of transmission rates, that's expensive to collect, and it's slower to collect, and it takes longer to get that feedback loop going.
+
+but there are certain steps along the way where you can in fact have pretty fast and low cost feedback loops. And as long as you're confident that that causality happens along the way, at times you can actually, you don't need to measure the impact. You can only measure, you only have to measure these things early on. And like the classic case for that is vaccines, where we know the efficacy of a vaccine. We know that if, you know, let's say it needs to be given to a child,
+
+in a hospital at the day of birth, then you don't really need to measure the incidence of the disease after that. What you can actually just measure is what proportion of children born in a hospital are actually getting the vaccine on the day of birth. That's faster. That can be a routine system. Based on that, you can see where there's problems and you can act on it. yeah, there are all kinds of ways of...
+
+or there are ways of short-circuiting it, the delay in time and the cost, based on this causal chain of logic.
+
+Matthew Brown (36:54.958)
+That's an interesting thing. I'm just trying to think how to take this type of thinking, which is very large scale social impact and maybe adapt and copy and paste a little bit for the sort of work my clients might be doing. So I have pharmaceutical clients, I have engineering clients where there's a few common factors between those tends to be long-term.
+
+projects to develop a drug, as you know, right? takes 12, 15 years to get to market. Really long term. Secondly, really expensive. Whether you're doing engineering or drug development, it's a lot of clever people using expensive kit for long periods of time. Thirdly, the cost of failure.
+
+Steven Chapman (37:23.918)
+Yeah.
+
+Matthew Brown (37:38.968)
+is very high. You get it wrong, you just go right off the whole thing and it's not reusable. And the rewards for success are very high as well. So it sounds like it's an economic assessment we're talking about here rather than a social impact assessment. I wondered if, so the first thing I'm thinking of is,
+
+lead and lag measures. I've a fair amount of work with a methodology called 4DX. don't know if you've come across 4DX, four disciplines of execution, Stephen Covey, really good stuff. And he talks about lead and lag measures. He says, look, people always measure the lag measure because it's easy accessible. by the time you get it, it's too late to do anything about it. So sales volumes, revenue, whatever. You need to really look at the lead measure. So what is the thing that's driving the revenue and track all of that?
+
+So it seems that we need to differentiate between that. Is there anything you think from the work that you've done in large scale public programs that people running smaller programs in a corporate environment could usefully use to set things up well, measure well and adapt well? Is there anything that falls into that category, do think?
+
+Steven Chapman (38:46.862)
+Oh, wow. That's a challenging question. First of all, you talk about Stephen Covey and the lagging and the leading measure. In fact, when you started out describing my work and monitoring and evaluation, you described it in a lagging way and then I corrected you. No, in fact, it can have leading elements to it through due diligence and bringing learning into decision-making about the known knowns and the known unknowns, et cetera.
+
+Matthew Brown (39:04.933)
+Yeah.
+
+Steven Chapman (39:16.366)
+And we also just talked about this idea of the causal chain of things and having either hypotheses or evidence that one thing leads to another. And that is in fact a leading set of indicators because you think if this happens then eventually we can expect the impact. So you know I think.
+
+Matthew Brown (39:30.404)
+Mm.
+
+Steven Chapman (39:43.872)
+you know, my experience, my limited experience in businesses is that these sort of causal, this causal chain thinking actually exists almost everywhere. You know, I do this, that leads to profit. I do this, this leads to cashflow. I do this, this leads to employee retention or something like that. in my experience in large organizations that people are
+
+Matthew Brown (39:54.884)
+Hmm.
+
+Steven Chapman (40:11.426)
+very focused on leading indicators. Now, whether those are true or not is a fair question. So you can come up with a theory of change. This leads to this, this leads to this, but there might be a lot of known unknowns in that chain. And that's where monitoring and evaluation comes in, is you just go ahead and state your theory. I'm very interested in your theory, but then I'm equally interested in testing your theory.
+
+Matthew Brown (40:19.332)
+Yeah.
+
+Steven Chapman (40:41.09)
+does this really lead to that, or is it just a belief? I think I've tried to avoid your question.
+
+Matthew Brown (40:46.192)
+So that's interesting. We, yeah, that's well avoided. No one watching would have noticed the evasion, but I picked it up. So there's no right answer to the question. I'm just interested. just thinking as we go along, one of the things that struck me as one of my previous guests, Mark Bishop, he's a chair of governance at a big school group. And he said, he talks about the three M's of misery, micromanagement, measurement, and something else beginning with I should remember, but I've forgotten. And.
+
+And I think there's a tendency to, in a corporate setting, to say, because we can measure it and we know it's related to the outcome, that's the thing we should really focus on. So to give you a specific example, I've got a friend who works in recruitment and at a relatively junior level and they get...
+
+measured on the number of calls they make. So that's a key to recruiters or to candidate, whatever it is, right? And that's a key metric. And it's a key metric because it's easy to track. And definitely there's a relationship between number of calls made and number of recruitment deals signed. But it's hardly the only thing. part of the problem is, it just leads to micromanagement. Dave, why did you only do 17 calls today? You meant to be doing 20. And Dave can legitimately say, yeah, but actually one of those was
+
+my key client, we spent 20 minutes on the phone, I've built a good quality long-term relationship. So there's the qualitative rather than the quantitative aspect which maybe isn't properly captured in some of these environments. It was what I was thinking about.
+
+Steven Chapman (42:20.696)
+Well, I think that's true. Certainly one thing that, you know, as I've led larger and larger teams doing these sort of things, one of the messages I give to people is that, you know, it's important to measure, but almost every measure has an unintended consequence to it also. so, and that may be cynicism. That, you know, I have to report on, you know, or I have to do my 20 calls, but I, but, you know, I'm not being rewarded for what really matters.
+
+And it can lead to, yeah, stupid indicators that give an incentive to do something that in fact isn't needed, and it disincentivizes things that aren't needed. I mean, I can go back to this report that I talked about that, you know, in 1989, over the years, became more more sophisticated in terms of eventually being able to calculate across, you know, 100 countries, or 80 countries, I think, at the time.
+
+multiple health areas, could describe, using a mathematical model, just how many lives saved and years of healthy life were being extended month on month across this gigantic at that time organization. And it was a real thing to have developed. And I came to realize that it was actually a terrible mistake to have.
+
+have done this because for the organism, because it had, yeah, it was a beautiful thing and it was very, very interesting. Yet at the same time, and it led to decision making that favored doing things at mass scale that actually had really big impact, but it disfavored innovating. It disfavored trying something new because you would not get a big bump on your monthly health impact score. And, and I think that was very
+
+bad for the organization. it's my perfect example of be careful of what you're measuring because there can be unintended negative consequences.
+
+Matthew Brown (44:28.008)
+and I guess people get, you know, we're on a train and there's big money behind it, there's a lot of people on it, it's kind of trains are famously hard to deviate from their course and know playing you can do so I just wondered if you had any thoughts on thinking about the organizations you've worked with.
+
+What are the characteristics of a team that really is able to learn, understand its biases, change the course when necessary? So what are the ones that look like agile planes compared with those that look like trains on tracks where there can be no change? What have you seen that differentiates between those two?
+
+Steven Chapman (45:05.794)
+Well, I think it's really important if you're in the monitoring and evaluation field to be deeply committed to honesty. I think it's easy within, particularly in these organizations that have a lot of money and people want to do new things, is just to go along with things.
+
+and maybe overstate the evidence or understate the evidence or by overstating it, you hear people say, yeah, that works, but they don't tell you what the limits are to their understanding of that. So I think you need to be really rooted in honesty and reality and be able to say, well, I don't know, because there's so many things that aren't studied.
+
+So when they turn to you, the expert, well, what do we know about this? And many times I have to say, I don't know. That's not easy to say in a professional environment. But I prepared to say it, because I think it's part of the professionalism of an &E person. It's not a profession, by the way. But there is professionalism, I think, that you need to have in doing that work.
+
+Matthew Brown (46:09.764)
+No.
+
+Matthew Brown (46:27.17)
+Yeah, so I'm just wondering on that, you, so something we see a lot in the business world unhelpfully is people with absolute certainty about things, you know, this is definitely the way forward, you know, really, you sure, and what you never hear is one, error bands, you know, we think it's this plus or minus x, and you never hear probabilistic thinking, you never say we have a, and maybe it's hard to,
+
+Calculate, but you should nonetheless try to do so to say we have 95 % probability of this or We'd like to go ahead, but it's a 50-50 shot but I'm assuming that's a common way of Deploying judgment and and projecting information in your world is that true or not?
+
+Steven Chapman (47:15.874)
+I'm not sure it's true. mean, I think that there are many who are trying to communicate evidence with that confidence level attached to it. think that there are many people who are hearing these things. But that communication can break down. So you may not have somebody who is capable of talking about uncertainty.
+
+You may not have a listener who is capable of hearing about uncertainty. you know, tell me, is this going to work or not? You know, they're looking for confirmation. They may not even get a full confirmation, but they'll hear, I got the confirmation. Yeah, I spoke to them. And off we go. So there's a lot of bias that comes in. It's a fraught moment, really. Things are moving fast in organizations. Decision-making processes are quick.
+
+Matthew Brown (47:55.578)
+Hmm.
+
+Steven Chapman (48:15.05)
+You may not be up on all the data. You're expected to speak. Decisions need to be made now. It's tough.
+
+Matthew Brown (48:28.296)
+Well, can we explore ways through that a little bit? So just as an anecdote, I recently went to a talk in London on a health related, pharmaceutical related topic. And I went, I took us two guests, two people who worked in pharmaceuticals. I don't know anything about this stuff. And the talk was really good, but my word, had a lot of data. know, it was 72 PowerPoint slides, each of which had 140 data points. After about three, I just...
+
+I wanted to throw myself out of the window. was just all too much. And at the end, I just felt really sheepish because I brought these people along. And I said, I'm really sorry that I was so data heavy. They both looked at me and said, what are you talking about? All conversations we have in Pharma are exactly like that. All of them. No one would ever say anything without presenting all the data.
+
+Maybe that's the right thing to do to substantiate your communication. I just have a question mark whether it's the right thing to do in your communication. What have you seen about really, and we're getting on to doing by the way, sort of the third part here, which is the doing the work. What have you seen about effective communication of complex matters? How do you make it work well?
+
+Steven Chapman (49:28.952)
+Yeah, yeah, yeah.
+
+Steven Chapman (49:38.668)
+Well, first of all, it's an interesting story you tell about, least in that audience, everyone is so technically trained to look at a full data set. mean, this is the way we're trained in graduate school also. You're trained to actually write up an academic journal article with a little statement on the evidence base, you research question the...
+
+methods you're going to use, the analysis it's done, the conclusions, the limits, and mostly, or certainly at universities or graduate schools, that's how you communicate with one another. Every study is communicated with multiple PowerPoint slides and a long story before you get to the end. I've, if anything, what I've learned over my career is most people aren't trained to listen.
+
+And maybe that's, you know, maybe most people want to jump out the window after the third slide. And the best thing to do generally, if you're not in a technically homogenous environment, is just to flip it and start with the conclusion, always state what the limitations are. And then only, I think, go into the technical details if you have to. There's a guy I read on named Paul Krugman, who's a Nobel Prize winner in economics.
+
+for years was on the New York Times opinion page, now on something called Substack. And he is a super highly technical communicator of economics knowledge. And he's just brilliant at it. I do have a bachelor's degree in economics. I'm not super trained in it, but I love reading him.
+
+And I was wondering the other day, like, what is his formula? He doesn't overly simplify. at times, he actually gives you technical details. He might even warn you, this is going to be very technical. But let me see if I can train you on it. He's not always topical. I mean, he's not always following the headline. So what is it that makes him a brilliant communicator? And I think the answer is that if you read him, he's a great teacher. So somehow you've
+
+Steven Chapman (52:01.218)
+read them and you feel transformed by having read them because you feel smarter. Somehow he's made you smarter, meeting you at your level.
+
+Yeah, he's a great teacher. there's another guy out there, somewhat in my field, but also an economist named Jeffrey Sachs, who's at Columbia University. he's also, this guy, he can talk about macroeconomics and refashioning an entire economy. He can also talk about malaria infection rates and he's just gripping to listen to on either topic.
+
+And I think because he's just a great teacher and so yeah, I try not to beat everybody over there. I try not to be pedantic and beat everyone over the head with the technical details. I try to start with a conclusion. I maybe try to be very empathetic as maybe Krugman and Sax are about where you are and where I want to try to bring you in the discussion in a teaching way.
+
+Matthew Brown (53:13.934)
+Maybe it's a central path. I feel like earlier in our conversation today, I was trying to get to the real numerical validation of these intangible apps. I was trying to make you feel more data-driven and analytical. I think at the end of it, I may be saying, no, we just need to tell a good story. And maybe it needs to be both. I certainly think that the great leaders I've seen in my business career.
+
+They've been all over the detail, but they've never really talked about it. I've got a reasonable degree of confidence in what I'm saying based on my understanding of the nuts and bolts, but it's always a sort of charismatic call to action rather than down in the weeds. don't know, maybe you are automatically in the middle. Maybe you can get a great message across and only because you are all over the data. I don't know.
+
+Steven Chapman (54:13.326)
+Well, I don't like, admire others in my field for their communication skills more than I feel confident in my own. I worked in conservation for a while with the worldwide fund for nature. And those guys are really good at communicating. And I remember them talking about sharks or something like that. And, and, and, they, this one expert was talking about
+
+know, threats to sharks, but he said, well, but they're the lions and tigers of the sea. you know, evoked things that, know, yeah, exactly. And maybe, you know, whatever bias you have against sharks, know, like jaws or, you know, you don't like them, you know, who cares about the sharks? Let them go away, get them off my beach. But now, if they're the lions and tigers of the sea, I want to protect them. It was powerful.
+
+Matthew Brown (54:46.276)
+They are. Yeah, it's really evocative, isn't it?
+
+Matthew Brown (55:06.201)
+Yeah.
+
+Steven Chapman (55:07.95)
+communication through analogy and perhaps wittingly or not getting over people's biases. It was brilliant.
+
+Matthew Brown (55:20.09)
+So framing a shark as something which may appear in one way, but it's worth preserving. It's not a threat, it's worth preserving in other ways. Very interesting. Thank you, Steve. So I think I'd like to maybe wrap up the doing bit with just a bit of nuts and bolts, day-to-day stuff around working practices. So you've been working a long time, you've evolved your own systems for creating the output that you create. Do you have any things you'd like to share around useful rules of thumb?
+
+personal daily or weekly rituals and disciplines, key habits that you think have enabled you to do the sort of stuff that you've
+
+Steven Chapman (56:01.518)
+Well, I have to say it's changed a lot over my career. You know, I started out as a specialist or a technical person in a limited area, which was AIDS prevention and family planning mostly. And particularly about data related to how people are behaving and how you can influence how people were behaving. I read everything. I was producing studies myself. I was...
+
+going to conferences, I knew what was coming up. I was constantly being made aware of the depth of knowledge or the limits to knowledge. So I really had my arms around things. Then, in I guess Peter principle ways, I got elevated to overseeing people who were in part working in that area, but in part working in areas that I was less deeply engaged with.
+
+And I really had to change the way I behaved. the first big shift is to realize that you're not the expert. And I think a lot of technical people, when they do move up the ladder, don't get that memo. And so they start thinking, I need to be smarter than everybody else in the room, because I was always smarter in my limited area. Now I can be smarter on all kinds of things.
+
+And I see this mistake happen too often among technical people who move up. I needed to learn, and everyone needs to learn, that you're not the expert. The person in front of you is the expert. You now need to learn how to understand enough about what that expert should bring out to help that expert communicate things to you. And you can do that because you've also struggled communicating.
+
+So you should be able to, with empathy, bring that help, I think, to others. But I think at the same time, for me, it's always been incumbent upon me to actually still understand what is going on technically. So I will spend time before an issue comes up, you know, looking at Google Scholar. I don't know if you're familiar with that, but Google Scholar.
+
+Steven Chapman (58:26.642)
+is a Google search, but for only academically published articles. And one benefit of graduate school is I learn to read these articles and I can learn to read them relatively quickly. I know what I'm looking for. I'm looking for systematic reviews of where multiple studies are summarized and analyzed simultaneously, or meta-analysis is another word for them. And so I'm looking for those things
+
+If someone is telling me, this is a proven thing, then I'm going to interrogate whether in fact I'm being told the truth. I do not want to be a naive consumer of technical information. I'm out looking for critiques also for voices that perhaps have not drank the Kool-Aid on the topic and who are questioning things. Now those can turn up a bunch of cranky
+
+comments, but some of those comments are deeply important. So I do feel like I need to show up highly informed, so I need to give myself enough time to do that. Now, do I, you know, this was particularly an issue when I worked in philanthropy where, you know, we were working in poverty alleviation and refugees and agriculture and renewable energy and climate change and just the breadth of
+
+of subject matter was gigantic. Hundreds of grants had to be approved every year. They were meaningful in terms of amounts of money. And I had to form an opinion on all of those quickly. And that's hard to do. It's hard to do one's job correctly in my field given the pace of decision making. So again, I work long hours and try to stay focused.
+
+Matthew Brown (01:00:23.204)
+Yeah, so to get back to the long hours question, I mean, I know that you, so all of us need to build in time and space for reflection, stepping down. I know that one of the things you do is long trips on two wheels and four wheels, for example, right? And...
+
+You might want to share your next trip because I've forgotten the name of the two destinations simply because they're so far apart and no human being in their right mind would contemplate traveling between one and the other. And yet you are. I just wanted you to maybe reflect on what you get out of the long periods of disconnection in terms of decluttering mentally, getting greater mental clarity.
+
+Steven Chapman (01:01:03.468)
+Well, the trip I'm about to take can be thought of as Cape to Cape. And the first Cape is called Nordkap, which is the northern Cape of northernmost Cape that you can drive to in Norway. And the second Cape is Cape Agolus in South Africa, which is the southernmost Cape you can drive to in Africa.
+
+And I'm going to start on that trip in May. And I'm doing it on four wheels this time, unlike the two wheel trips, four of which we've taken together. I don't know if you remember, but of course we've gone to Northern England, we've gone around Ireland, we've gone across the United States, and we went to Berlin once. And you kept going.
+
+Matthew Brown (01:01:48.08)
+clockwise.
+
+Matthew Brown (01:01:52.984)
+Yes. Correct.
+
+So, mean, just personally for me, you know, I've stopped doing that sort of stuff, but what I need to do is I need to find an activity which replicates it, because you do all the thinking on, I don't know about you, but you do all the thinking on the road. You just pack away so much stuff, whether it's short-term concerns about work or family, a house, whatever, but also the long-term stuff. And there's something about moving through the landscape, which, you know, from a pure mental health point of view, I think there's nothing like it really. I mean, it's an extraordinary thing.
+
+Steven Chapman (01:02:25.198)
+Well, motorcyclists, I'm sure you're, I think you're saying is it, you know, you're sitting that, you're in that helmet, you're alone, got the drone of the engine and it's meditative. And you can't help but feel relaxed from it and excited by the speed and what you're seeing and, and, you know, and how cool you are, you know, all these things that, you know, just build you up and,
+
+Matthew Brown (01:02:48.281)
+Yeah.
+
+Steven Chapman (01:02:52.162)
+So yeah, that's a great release for me. Sports in general helped me. yeah, exactly. Real tennis, exactly. I play padel now and I love doing these things and I miss it if I'm not doing it. And I certainly will feel the stress if I'm not doing these things regularly.
+
+Matthew Brown (01:02:58.914)
+Of course, records and all the rest of it. Real tennis. Real tennis, not record. Yeah.
+
+Matthew Brown (01:03:14.8)
+Yeah, interesting. Well, look, this has been a great chat. I just wanted to have one sort of final wrap up question. I think I'd be interested to just reflect back. So you've been doing this for the best part of 40 years.
+
+I'd just be interested to know what, not what you've learnt along the way, but what you understand about human psychology, organisational psychology now, that you really, really wish someone had told you right at the beginning, which, having known it as a known-known rather than having it in the unknown-unknown bucket, would have greatly increased how you deliver an impact for your end beneficiaries. Does anything spring to mind?
+
+Steven Chapman (01:03:52.824)
+Yeah, well, sure. There's certainly times over that long period where I've been very happy and other times when I've been much less happy. my first job I was very happy in. there were a couple of things about it. think it was growing. So when you're in a growing organization, it's very different than when you're in one that's
+
+that's perhaps stagnant or getting smaller. And I've been in those also and it's just a much nicer place to work. There's more opportunity. You're hopeful about the future. You're less afraid, I guess, about the future. And I certainly would recommend to my younger self, well, look for growing organizations and beware of those that are stagnant or getting smaller because your experience there is going to change a lot.
+
+And also that first organization was, you know, partly because of my work, but the way the place reacted to my work, it was a very evidence-based organization. And over the course of my careers, I've worked in some that are clearly evidence-based, some who say they're evidence-based but are not, and others who really don't care about the evidence at all. And that's a very different experience also.
+
+I think it has a lot to do with leaders. And there's a type of leader of an organization that's not afraid of having evidence come in and be part of the decision-making process, shoulder to shoulder perhaps with that leader, or even reducing the power of that leader. Somehow they're comfortable with that. Those leaders I like working for. There's a certain type of leader out there that needs to be the smartest person in the room.
+
+and will reject evidence if it somehow undercuts them and it creates a fear environment. so yeah, if like to my younger self, I guess I would say, join organizations that are growing and under leadership that's not afraid to hear evidence or perhaps the truth at times.
+
+Matthew Brown (01:06:12.13)
+even if it hurts. Well, on that positive note, Steve, thank you so much for your time today. For me, it's been a great chat and I hope our viewers and listeners have got something out of it. If anyone wants to get in touch with you to further pick your brains or contract you for some fabulous consulting work, how do people get in touch?
+
+Steven Chapman (01:06:13.358)
+even if it hurts.
+
+Steven Chapman (01:06:30.174)
+LinkedIn, think is probably the best way. Steven Chapman is my name and I'm now a self-styled senior monitoring and evaluation strategist. And maybe I'm the only Steven Chapman with that self-styling. Maybe there are hundreds of others, I don't know. But I think that's the best way.
+
+Matthew Brown (01:06:50.976)
+Let's hope not. Let's hope there's only one Stephen Chapman. Steve, again, thank you so much for your time. Really, I've enjoyed this. Stick around for a moment, but otherwise, thanks. We'll speak soon.
+
+Steven Chapman (01:07:03.31)
+Thank you very much. was one other thing I was going to say about the John Snow pub on Broadway Street in Soho is they do not serve. It's a beautiful pub. It's got this historic pump outside, but they do not serve London Pride.
+
+Matthew Brown (01:07:09.367)
+yes.
+
+Matthew Brown (01:07:19.152)
+barely worth visiting then. On that negative note and boy are we all thirsty it's Friday afternoon here. Thanks for your time Steve, we'll catch up soon.
+
+Steven Chapman (01:07:29.846)
+I enjoyed it. Thank you very much, Matthew.
+
